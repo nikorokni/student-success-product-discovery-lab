@@ -1,0 +1,9 @@
+horizon,product_bet,outcome,success_measure,dependency,owner,status
+Now,Guided first-week checklist,Increase early activation,7-day onboarding completion,Validated task sequence,Product Manager,Discovery complete
+Now,Need-language support finder,Improve help-to-action conversion,Meaningful support action completion,Service taxonomy,Product Designer,Prototype
+Now,Product event instrumentation,Create reliable decision evidence,Event completeness and quality,Analytics schema,Analytics Lead,In design
+Next,Calendar-aware reminders,Improve key-task completion,Key-task completion and opt-out rate,Notification preference centre,Engineering Lead,Planned
+Next,Warm support handoff,Improve support completion,Accepted-to-completed action rate,CRM integration,Service Owner,Planned
+Next,Student-controlled data centre,Build trust and informed consent,Preference completion and trust score,Privacy review,Product Manager,Planned
+Later,Peer-tested journey tips,Increase confidence at friction points,Task confidence score,Content governance,Content Lead,Uncommitted
+Not now,Automated predictive classification,Avoid unproven high-stakes automation,No deployment without governance,Causal and fairness evidence,Product Council,Rejected

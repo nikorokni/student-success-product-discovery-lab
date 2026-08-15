@@ -1,0 +1,9 @@
+opportunity_id,opportunity,theme,reach,impact,confidence,effort,rice_score,decision,evidence_summary
+OP-01,Make the first meaningful tasks visible and sequenced,Activation,1100,3,0.85,5,561.0,Now,"Synthetic interviews and funnel data show uncertainty before task failure"
+OP-02,Explain where to get help without requiring students to know the service map,Help discovery,900,2,0.90,4,405.0,Now,"Help-content views do not reliably convert into completed support actions"
+OP-03,Send calendar-aware reminders for incomplete priority tasks,Activation,900,2,0.75,5,270.0,Now,"Commuter and part-time proto-personas describe timing rather than motivation as the barrier"
+OP-04,Offer a warm handoff to a named human support route,Support access,500,3,0.80,8,150.0,Next,"Accepted invitations complete at a high rate when the next action is explicit"
+OP-05,Create a consent-based action queue for support staff,Service workflow,400,3,0.70,8,105.0,Next,"Operational teams need prioritised context without opaque student scoring"
+OP-06,Enable peer-tested tips at known journey friction points,Confidence,700,1,0.60,3,140.0,Later,"Synthetic interviews suggest students trust concise guidance from similar peers"
+OP-07,Build an automated predictive risk classification model,Prediction,1200,3,0.45,13,124.6,Not now,"High reach but weak causal evidence and disproportionate privacy and fairness risk"
+OP-08,Create a student-controlled progress and data-preference centre,Trust,800,2,0.70,8,140.0,Next,"Transparency and control are prerequisites for sustained use"

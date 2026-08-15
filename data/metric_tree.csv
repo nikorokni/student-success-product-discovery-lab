@@ -1,0 +1,12 @@
+level,metric,definition,owner,cadence,direction
+North Star,Meaningful support action completed within 7 days,"Percentage of eligible students who complete an agreed human or self-service action within seven days",Product Manager,Weekly,Increase
+Outcome,First-term continuation,Percentage continuing after the first term,Student Success Director,Termly,Increase
+Outcome,Week-four active rate,Percentage completing at least one meaningful product or academic action in week four,Product Analytics Lead,Weekly,Increase
+Input,Seven-day onboarding completion,Percentage completing the defined activation tasks within seven days,Onboarding Product Lead,Weekly,Increase
+Input,Help-to-action conversion,Percentage starting a help journey and completing an appropriate action,Service Product Lead,Weekly,Increase
+Input,Accepted-to-completed support rate,Percentage accepting support and completing the next agreed action,Student Support Lead,Weekly,Increase
+Quality,Incorrect-route rate,Percentage of support journeys transferred because the suggested route was wrong,Service Owner,Weekly,Decrease
+Guardrail,Reminder opt-out rate,Percentage disabling reminders after exposure,Product Manager,Weekly,Decrease
+Guardrail,Median staff handling time,Median minutes required to resolve an Orbit-referred case,Student Support Lead,Weekly,Do not increase
+Trust,Prompt trust score,Average agreement that prompts are understandable and appropriate,Research Lead,Monthly,Increase
+Fairness,Support coverage gap,Maximum difference in eligible-to-invited rate across monitored product segments,Responsible Product Lead,Weekly,Decrease

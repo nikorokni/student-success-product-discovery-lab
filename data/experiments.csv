@@ -1,0 +1,7 @@
+experiment_id,product_bet,hypothesis,primary_metric,baseline,target,mde_pct,sample_size,status,result,guardrail
+EXP-01,Guided first-week checklist,"If priority tasks are sequenced with a clear next action then more students will complete onboarding within seven days",7-day onboarding completion,0.79,0.85,7.6,620,Designed,Pending,Support contacts per activated student
+EXP-02,Need-language support finder,"If students select the situation they face rather than a department then more help journeys will end in a completed action",Meaningful support action completion,0.46,0.55,19.6,480,Designed,Incorrect-route rate
+EXP-03,Calendar-aware reminder,"If students choose when reminders arrive then key-task completion will improve without notification fatigue",Key-task completion,0.71,0.76,7.0,760,Backlog,Pending,Reminder opt-out rate
+EXP-04,Warm handoff,"If an accepted support invitation shows a named route and retained context then appointment completion will improve",Accepted-to-completed support rate,0.81,0.87,7.4,520,Backlog,Pending,Median staff handling time
+EXP-05,Transparent prompt explanation,"If every prompt explains why it appeared and offers data controls then trust will improve without reducing useful support uptake",Prompt trust score,3.4,4.0,17.6,300,Discovery,Pending,Support acceptance rate
+EXP-06,Automated risk classification,"If a predictive score prioritises students then staff response time may fall",Median response hours,22.0,16.0,27.3,0,Rejected,Not run,Fairness and privacy review

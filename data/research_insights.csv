@@ -1,0 +1,11 @@
+insight_id,evidence_type,participants_or_records,theme,insight,severity,opportunity
+INS-01,Synthetic interview,8,Activation,"Students interpret a long unsequenced checklist as administrative complexity rather than a clear path",High,Sequence the first meaningful tasks
+INS-02,Synthetic interview,6,Help discovery,"Students describe their problem in everyday language but services are organised by institutional department",High,Translate needs into support routes
+INS-03,Synthetic interview,5,Timing,"Commuter and working students miss actions because reminders arrive outside their planning window",Medium,Calendar-aware reminders
+INS-04,Synthetic support-ticket synthesis,120,Navigation,"Users repeat information when transferred between support teams",High,Warm handoff with context
+INS-05,Synthetic interview,7,Trust,"Students want to know why a prompt appeared and whether staff can see their activity",High,Transparent data controls
+INS-06,Synthetic journey data,1500,Activation,"Completion of onboarding and the first key task is associated with stronger week-four activity",High,Prioritise guided activation
+INS-07,Synthetic journey data,1500,Support conversion,"A visible help page alone does not guarantee a completed support action",High,Measure end-to-end support completion
+INS-08,Synthetic staff workshop,9,Workflow,"Support teams need an actionable next step rather than another undifferentiated dashboard",Medium,Consent-based action queue
+INS-09,Synthetic accessibility review,12,Accessibility,"Time-limited banners and colour-only status cues create avoidable barriers",High,Accessible persistent guidance
+INS-10,Synthetic interview,5,Confidence,"Students value confirmation that they have completed the right task",Medium,Progress feedback and confirmation

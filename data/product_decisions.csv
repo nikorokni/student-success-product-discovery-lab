@@ -1,0 +1,6 @@
+decision_id,decision,options,recommendation,rationale,status,owner,review_date
+DEC-01,Primary product outcome,"App opens | Help page views | Meaningful support action",Meaningful support action,"Measures completed progress rather than attention",Approved,Product Council,2027-06-30
+DEC-02,Initial intervention logic,"Opaque prediction | Transparent behavioural rules | Staff-only referrals",Transparent behavioural rules,"Allows explanation consent and human review while evidence matures",Approved,Responsible Product Lead,2027-05-31
+DEC-03,Support navigation,"Department directory | Need-language finder | General chatbot",Need-language finder,"Matches how students describe problems and supports measurable routing quality",Approved,Service Product Lead,2027-06-15
+DEC-04,Reminder control,"Fixed schedule | Personal timing preferences | Maximum-frequency optimisation",Personal timing preferences,"Optimises usefulness while protecting autonomy",Approved,Product Manager,2027-06-30
+DEC-05,Automated risk score,"Launch pilot | Shadow evaluation | Reject",Reject for current roadmap,"Evidence is synthetic and insufficient for high-stakes prioritisation",Approved,Product Council,2027-09-30

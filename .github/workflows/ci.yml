@@ -1,0 +1,32 @@
+name: Product data validation
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install application dependencies
+        run: pip install -r requirements.txt
+      - name: Check deterministic data generation
+        run: |
+          cp data/student_journeys.csv /tmp/student_journeys.csv
+          python scripts/generate_synthetic_data.py
+          cmp data/student_journeys.csv /tmp/student_journeys.csv
+      - name: Validate Python syntax
+        run: python -m py_compile app.py scripts/generate_synthetic_data.py
+      - name: Validate product datasets
+        run: python -m unittest discover -s tests -v
+      - name: Smoke-test dashboard data loading
+        run: python -c "import app; assert len(app.load_data()['journeys']) == 1500"

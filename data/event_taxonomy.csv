@@ -1,0 +1,9 @@
+event_name,trigger,required_properties,product_question,data_classification
+orbit_onboarding_started,Student opens the guided setup,student_pseudonym;timestamp;entry_point,Where does activation begin,Pseudonymous
+orbit_task_completed,Student completes a defined activation task,student_pseudonym;task_id;timestamp;completion_route,Which tasks predict journey progress,Pseudonymous
+orbit_help_need_selected,Student chooses a need in everyday language,student_pseudonym;need_category;timestamp,Which needs drive help journeys,Pseudonymous-sensitive
+orbit_support_route_viewed,Product shows a support route,student_pseudonym;route_id;reason_code;timestamp,Are recommendations visible and explainable,Pseudonymous-sensitive
+orbit_support_invitation_accepted,Student accepts a support invitation,student_pseudonym;route_id;timestamp;consent_version,Where does support uptake occur,Pseudonymous-sensitive
+orbit_support_action_completed,Agreed support or self-service action completes,student_pseudonym;action_type;timestamp;outcome_code,Does the journey create meaningful progress,Pseudonymous-sensitive
+orbit_reminder_preference_changed,Student changes timing or disables reminders,student_pseudonym;preference;timestamp,Are reminders useful or fatiguing,Pseudonymous
+orbit_data_preference_changed,Student changes data-sharing preferences,student_pseudonym;preference;consent_version;timestamp,Are privacy controls used,Restricted audit

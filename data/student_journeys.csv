@@ -1,0 +1,1501 @@
+student_id,school,study_mode,commuter_status,entry_route,onboarding_complete,week_1_logins,key_task_complete,week_4_active,help_viewed,help_request,disengagement_signal_count,consented_data_use,support_eligible,support_invited,support_accepted,support_action_completed,response_hours,continued_first_term
+SYN-0001,Business,Full-time,Commuter,Undergraduate,0,5,0,0,0,0,3,1,1,0,0,0,,0
+SYN-0002,Business,Full-time,Commuter,Foundation,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0003,Health,Full-time,Commuter,Undergraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0004,Business,Full-time,Commuter,Undergraduate,1,18,1,0,0,1,1,1,1,1,1,1,28.7,1
+SYN-0005,Engineering,Part-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,0
+SYN-0006,Health,Full-time,Commuter,Postgraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0007,Computing,Full-time,Commuter,Postgraduate,1,18,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0008,Engineering,Full-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,0
+SYN-0009,Computing,Full-time,Commuter,Postgraduate,0,4,1,1,0,0,1,1,0,0,0,0,,1
+SYN-0010,Health,Part-time,Residential,Postgraduate,1,12,1,1,1,1,0,1,1,1,1,0,13.0,1
+SYN-0011,Engineering,Part-time,Residential,Undergraduate,0,6,1,0,1,0,2,1,1,1,0,0,,0
+SYN-0012,Business,Full-time,Residential,Undergraduate,1,8,1,1,1,1,0,1,1,0,0,0,,1
+SYN-0013,Social Sciences,Full-time,Residential,Foundation,1,4,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0014,Health,Full-time,Commuter,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0015,Social Sciences,Full-time,Commuter,Postgraduate,1,14,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0016,Computing,Full-time,Residential,Undergraduate,1,8,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0017,Health,Part-time,Commuter,Undergraduate,0,5,1,1,1,1,1,1,1,1,1,1,6.5,1
+SYN-0018,Health,Full-time,Commuter,Undergraduate,1,16,1,1,0,0,0,0,0,0,0,0,,0
+SYN-0019,Computing,Full-time,Commuter,Undergraduate,1,11,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0020,Health,Full-time,Commuter,Postgraduate,1,15,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0021,Business,Full-time,Commuter,Undergraduate,1,6,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0022,Social Sciences,Full-time,Residential,Postgraduate,1,5,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0023,Health,Full-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0024,Social Sciences,Part-time,Residential,Undergraduate,1,12,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0025,Engineering,Full-time,Residential,Undergraduate,0,4,1,0,0,0,2,1,1,1,0,0,,0
+SYN-0026,Health,Full-time,Commuter,Undergraduate,1,10,1,1,0,0,0,0,0,0,0,0,,1
+SYN-0027,Engineering,Full-time,Commuter,Foundation,1,5,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0028,Business,Full-time,Commuter,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0029,Computing,Full-time,Residential,Foundation,0,5,1,0,0,0,2,1,1,0,0,0,,1
+SYN-0030,Business,Full-time,Commuter,Postgraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0031,Computing,Full-time,Commuter,Postgraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0032,Engineering,Full-time,Residential,Postgraduate,1,12,0,0,0,0,2,1,1,1,1,1,19.6,0
+SYN-0033,Engineering,Part-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,0
+SYN-0034,Engineering,Full-time,Residential,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0035,Computing,Full-time,Commuter,Postgraduate,0,2,1,1,0,0,2,1,1,0,0,0,,1
+SYN-0036,Engineering,Full-time,Residential,Undergraduate,1,16,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0037,Computing,Full-time,Commuter,Undergraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0038,Business,Full-time,Commuter,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0039,Engineering,Full-time,Commuter,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0040,Engineering,Part-time,Commuter,Undergraduate,1,4,0,1,1,0,1,1,0,0,0,0,,0
+SYN-0041,Engineering,Full-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0042,Computing,Full-time,Residential,Undergraduate,1,8,1,1,0,0,0,0,0,0,0,0,,1
+SYN-0043,Health,Full-time,Commuter,Foundation,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0044,Business,Full-time,Commuter,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0045,Computing,Part-time,Commuter,Postgraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0046,Business,Full-time,Commuter,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0047,Engineering,Full-time,Commuter,Postgraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0048,Health,Part-time,Commuter,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0049,Computing,Full-time,Commuter,Undergraduate,1,4,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0050,Business,Part-time,Residential,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0051,Engineering,Full-time,Residential,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0052,Computing,Full-time,Commuter,Undergraduate,0,3,1,1,0,0,1,1,0,0,0,0,,1
+SYN-0053,Engineering,Full-time,Commuter,Undergraduate,0,8,1,1,1,0,1,1,0,0,0,0,,1
+SYN-0054,Computing,Full-time,Commuter,Undergraduate,1,8,1,1,1,0,0,1,0,0,0,0,,0
+SYN-0055,Business,Full-time,Commuter,Undergraduate,1,18,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0056,Engineering,Full-time,Residential,Undergraduate,1,6,0,1,0,0,1,1,0,0,0,0,,0
+SYN-0057,Social Sciences,Full-time,Residential,Undergraduate,0,3,1,0,1,0,2,1,1,1,1,1,15.2,1
+SYN-0058,Computing,Full-time,Residential,Undergraduate,0,7,1,1,1,0,1,1,0,0,0,0,,1
+SYN-0059,Social Sciences,Full-time,Commuter,Undergraduate,1,12,1,1,0,0,0,1,0,0,0,0,,0
+SYN-0060,Business,Full-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0061,Business,Full-time,Commuter,Postgraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0062,Business,Full-time,Residential,Undergraduate,1,5,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0063,Business,Full-time,Residential,Undergraduate,0,8,1,0,1,1,2,1,1,1,1,1,24.8,1
+SYN-0064,Computing,Full-time,Residential,Postgraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0065,Health,Full-time,Commuter,Undergraduate,0,7,1,1,0,0,1,1,0,0,0,0,,1
+SYN-0066,Engineering,Full-time,Commuter,Undergraduate,0,7,1,1,1,1,1,1,1,1,1,1,16.6,1
+SYN-0067,Business,Part-time,Commuter,Postgraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0068,Social Sciences,Full-time,Commuter,Undergraduate,1,4,0,0,0,1,2,0,1,0,0,0,,1
+SYN-0069,Social Sciences,Full-time,Commuter,Undergraduate,1,16,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0070,Social Sciences,Full-time,Residential,Postgraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0071,Business,Full-time,Residential,Postgraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0072,Health,Full-time,Commuter,Undergraduate,0,13,1,1,1,1,1,0,1,0,0,0,,1
+SYN-0073,Computing,Full-time,Commuter,Undergraduate,1,11,1,1,0,0,0,0,0,0,0,0,,1
+SYN-0074,Health,Full-time,Commuter,Postgraduate,1,4,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0075,Business,Full-time,Residential,Postgraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0076,Health,Full-time,Commuter,Undergraduate,0,2,1,1,1,0,2,1,1,1,1,0,10.8,0
+SYN-0077,Business,Full-time,Commuter,Postgraduate,1,3,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0078,Health,Full-time,Residential,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0079,Health,Full-time,Residential,Postgraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0080,Engineering,Full-time,Commuter,Undergraduate,1,14,1,1,0,0,0,0,0,0,0,0,,0
+SYN-0081,Computing,Part-time,Residential,Postgraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0082,Business,Full-time,Commuter,Postgraduate,0,8,1,1,1,0,1,1,0,0,0,0,,1
+SYN-0083,Computing,Full-time,Residential,Undergraduate,1,3,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0084,Health,Full-time,Residential,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0085,Business,Full-time,Residential,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0086,Computing,Full-time,Commuter,Undergraduate,1,7,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0087,Computing,Full-time,Commuter,Foundation,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0088,Business,Full-time,Residential,Undergraduate,1,10,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0089,Engineering,Full-time,Commuter,Undergraduate,1,5,0,1,1,0,1,0,0,0,0,0,,1
+SYN-0090,Engineering,Part-time,Commuter,Undergraduate,0,1,1,0,1,0,3,1,1,1,0,0,,1
+SYN-0091,Business,Full-time,Residential,Postgraduate,1,8,0,0,0,1,2,1,1,1,1,1,16.5,1
+SYN-0092,Computing,Full-time,Commuter,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0093,Social Sciences,Part-time,Residential,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0094,Engineering,Part-time,Residential,Postgraduate,1,12,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0095,Business,Full-time,Commuter,Undergraduate,1,6,1,1,0,1,0,1,1,0,0,0,,0
+SYN-0096,Social Sciences,Full-time,Commuter,Undergraduate,1,9,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0097,Health,Part-time,Commuter,Foundation,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0098,Social Sciences,Full-time,Commuter,Postgraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0099,Business,Full-time,Commuter,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0100,Computing,Full-time,Residential,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0101,Social Sciences,Full-time,Commuter,Postgraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0102,Computing,Full-time,Commuter,Undergraduate,0,7,1,0,0,1,2,1,1,1,1,1,20.2,1
+SYN-0103,Engineering,Full-time,Residential,Undergraduate,1,7,0,0,0,0,2,1,1,1,1,0,43.4,1
+SYN-0104,Computing,Full-time,Commuter,Foundation,1,8,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0105,Computing,Full-time,Residential,Postgraduate,1,5,1,1,0,1,0,1,1,0,0,0,,1
+SYN-0106,Computing,Full-time,Commuter,Undergraduate,1,8,1,1,1,1,0,1,1,1,1,1,16.8,1
+SYN-0107,Health,Full-time,Commuter,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0108,Social Sciences,Full-time,Commuter,Undergraduate,1,16,0,0,1,1,2,1,1,0,0,0,,1
+SYN-0109,Engineering,Full-time,Residential,Undergraduate,1,4,0,0,0,0,2,1,1,1,1,1,9.6,1
+SYN-0110,Engineering,Full-time,Commuter,Undergraduate,0,9,1,1,0,0,1,1,0,0,0,0,,1
+SYN-0111,Business,Full-time,Residential,Undergraduate,1,6,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0112,Business,Part-time,Residential,Undergraduate,0,2,1,1,1,1,2,1,1,0,0,0,,1
+SYN-0113,Business,Full-time,Commuter,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0114,Social Sciences,Full-time,Commuter,Undergraduate,1,4,0,0,1,1,2,1,1,1,0,0,,1
+SYN-0115,Engineering,Part-time,Residential,Postgraduate,1,6,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0116,Computing,Full-time,Commuter,Undergraduate,1,12,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0117,Business,Full-time,Commuter,Undergraduate,1,17,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0118,Computing,Part-time,Commuter,Undergraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0119,Computing,Part-time,Residential,Postgraduate,1,5,0,0,1,1,2,1,1,1,1,1,67.4,1
+SYN-0120,Health,Full-time,Commuter,Undergraduate,1,12,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0121,Engineering,Full-time,Commuter,Undergraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0122,Engineering,Full-time,Commuter,Undergraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0123,Computing,Full-time,Commuter,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0124,Social Sciences,Full-time,Residential,Undergraduate,1,6,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0125,Health,Full-time,Commuter,Postgraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0126,Social Sciences,Full-time,Residential,Undergraduate,1,9,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0127,Engineering,Full-time,Commuter,Undergraduate,1,4,1,0,0,0,1,1,0,0,0,0,,0
+SYN-0128,Computing,Part-time,Residential,Postgraduate,1,8,1,1,1,1,0,1,1,1,1,0,24.2,1
+SYN-0129,Computing,Full-time,Residential,Undergraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0130,Health,Full-time,Commuter,Undergraduate,0,1,0,0,0,0,4,1,1,1,0,0,,0
+SYN-0131,Business,Full-time,Commuter,Undergraduate,1,5,1,1,0,0,0,0,0,0,0,0,,1
+SYN-0132,Computing,Part-time,Commuter,Undergraduate,0,3,0,0,1,0,3,1,1,1,1,1,18.9,0
+SYN-0133,Business,Full-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0134,Engineering,Full-time,Residential,Postgraduate,1,7,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0135,Engineering,Part-time,Commuter,Undergraduate,0,2,0,1,0,1,3,1,1,1,0,0,,0
+SYN-0136,Business,Part-time,Commuter,Postgraduate,1,13,1,0,0,0,1,1,0,0,0,0,,1
+SYN-0137,Business,Part-time,Commuter,Postgraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0138,Health,Full-time,Commuter,Undergraduate,1,6,1,1,1,1,0,1,1,1,0,0,,1
+SYN-0139,Business,Full-time,Commuter,Undergraduate,1,8,1,1,0,1,0,1,1,1,0,0,,1
+SYN-0140,Health,Full-time,Commuter,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0141,Engineering,Part-time,Residential,Undergraduate,1,12,1,1,0,0,0,0,0,0,0,0,,1
+SYN-0142,Business,Full-time,Commuter,Postgraduate,1,10,1,1,0,1,0,1,1,1,0,0,,1
+SYN-0143,Social Sciences,Full-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0144,Health,Full-time,Commuter,Undergraduate,1,6,1,1,1,1,0,0,1,0,0,0,,0
+SYN-0145,Social Sciences,Full-time,Residential,Undergraduate,1,4,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0146,Social Sciences,Full-time,Residential,Postgraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0147,Health,Full-time,Commuter,Postgraduate,0,5,1,1,0,0,1,1,0,0,0,0,,1
+SYN-0148,Business,Part-time,Commuter,Postgraduate,1,4,0,1,1,0,1,1,0,0,0,0,,1
+SYN-0149,Health,Full-time,Commuter,Postgraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0150,Engineering,Part-time,Residential,Foundation,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0151,Social Sciences,Full-time,Commuter,Undergraduate,0,4,1,1,1,1,1,1,1,1,1,1,37.5,0
+SYN-0152,Social Sciences,Full-time,Residential,Postgraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0153,Health,Full-time,Commuter,Undergraduate,1,5,1,1,0,1,0,1,1,1,1,1,12.4,1
+SYN-0154,Business,Part-time,Residential,Undergraduate,0,4,0,1,1,0,2,1,1,1,1,1,14.2,1
+SYN-0155,Engineering,Full-time,Residential,Undergraduate,1,8,1,1,1,1,0,1,1,1,1,1,15.8,1
+SYN-0156,Health,Full-time,Residential,Postgraduate,1,8,1,0,0,0,1,1,0,0,0,0,,1
+SYN-0157,Business,Full-time,Commuter,Undergraduate,1,10,0,1,0,0,1,1,0,0,0,0,,0
+SYN-0158,Business,Part-time,Residential,Undergraduate,0,3,1,1,0,1,1,1,1,1,1,1,2.5,1
+SYN-0159,Social Sciences,Full-time,Residential,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0160,Health,Full-time,Commuter,Postgraduate,1,6,1,0,0,0,1,1,0,0,0,0,,1
+SYN-0161,Social Sciences,Full-time,Commuter,Undergraduate,1,6,0,1,0,1,1,1,1,1,1,1,16.0,1
+SYN-0162,Computing,Part-time,Residential,Undergraduate,0,3,0,0,0,0,3,1,1,1,0,0,,1
+SYN-0163,Health,Full-time,Commuter,Postgraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0164,Social Sciences,Full-time,Residential,Undergraduate,0,3,1,1,0,0,1,1,0,0,0,0,,1
+SYN-0165,Computing,Part-time,Commuter,Undergraduate,1,12,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0166,Business,Part-time,Commuter,Undergraduate,1,6,1,1,1,1,0,1,1,1,0,0,,1
+SYN-0167,Business,Full-time,Commuter,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0168,Computing,Full-time,Residential,Postgraduate,1,11,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0169,Business,Part-time,Commuter,Undergraduate,1,8,1,1,0,1,0,1,1,1,0,0,,1
+SYN-0170,Engineering,Part-time,Residential,Foundation,1,10,0,1,1,0,1,1,0,0,0,0,,1
+SYN-0171,Business,Full-time,Commuter,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0172,Engineering,Full-time,Residential,Undergraduate,1,6,1,1,0,1,0,1,1,1,1,1,8.6,1
+SYN-0173,Business,Full-time,Residential,Undergraduate,1,3,1,1,0,1,0,1,1,1,1,1,16.0,1
+SYN-0174,Engineering,Full-time,Commuter,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0175,Engineering,Full-time,Commuter,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0176,Social Sciences,Part-time,Residential,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0177,Computing,Full-time,Commuter,Postgraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0178,Health,Full-time,Commuter,Postgraduate,1,5,1,1,1,1,0,1,1,1,1,1,10.2,1
+SYN-0179,Business,Full-time,Commuter,Undergraduate,1,6,1,1,0,1,0,1,1,1,0,0,,1
+SYN-0180,Social Sciences,Full-time,Residential,Postgraduate,1,3,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0181,Computing,Full-time,Commuter,Undergraduate,1,4,0,0,0,1,2,1,1,1,1,1,13.5,1
+SYN-0182,Engineering,Full-time,Commuter,Undergraduate,0,2,0,0,0,0,4,1,1,1,0,0,,0
+SYN-0183,Business,Full-time,Residential,Postgraduate,1,6,1,1,0,0,0,1,0,0,0,0,,0
+SYN-0184,Computing,Full-time,Commuter,Undergraduate,1,10,1,1,0,1,0,1,1,1,1,1,12.0,1
+SYN-0185,Business,Part-time,Commuter,Undergraduate,1,4,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0186,Engineering,Full-time,Commuter,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,0
+SYN-0187,Social Sciences,Part-time,Commuter,Foundation,0,6,0,0,1,0,3,1,1,1,1,1,18.3,1
+SYN-0188,Computing,Full-time,Commuter,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0189,Engineering,Full-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0190,Engineering,Full-time,Commuter,Undergraduate,1,18,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0191,Health,Full-time,Commuter,Undergraduate,0,6,1,1,1,0,1,1,0,0,0,0,,1
+SYN-0192,Engineering,Full-time,Residential,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,0
+SYN-0193,Engineering,Full-time,Residential,Undergraduate,0,1,0,1,0,0,3,1,1,1,1,1,21.8,1
+SYN-0194,Business,Full-time,Residential,Undergraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0195,Computing,Full-time,Commuter,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0196,Engineering,Part-time,Commuter,Postgraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0197,Business,Full-time,Commuter,Undergraduate,1,11,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0198,Computing,Full-time,Commuter,Undergraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0199,Health,Part-time,Commuter,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0200,Health,Full-time,Residential,Undergraduate,1,12,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0201,Engineering,Full-time,Residential,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0202,Engineering,Full-time,Commuter,Postgraduate,1,9,1,1,0,1,0,0,1,0,0,0,,1
+SYN-0203,Health,Full-time,Commuter,Postgraduate,1,13,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0204,Health,Full-time,Residential,Foundation,0,6,0,1,0,0,2,1,1,1,0,0,,1
+SYN-0205,Computing,Full-time,Commuter,Postgraduate,1,13,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0206,Engineering,Part-time,Commuter,Undergraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0207,Computing,Part-time,Commuter,Undergraduate,0,3,1,1,0,0,1,1,0,0,0,0,,1
+SYN-0208,Engineering,Part-time,Commuter,Postgraduate,0,7,1,1,1,1,1,1,1,0,0,0,,1
+SYN-0209,Computing,Full-time,Commuter,Postgraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0210,Computing,Full-time,Residential,Undergraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0211,Engineering,Part-time,Commuter,Undergraduate,1,4,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0212,Engineering,Part-time,Commuter,Foundation,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0213,Engineering,Full-time,Commuter,Undergraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0214,Social Sciences,Full-time,Commuter,Postgraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0215,Health,Full-time,Commuter,Undergraduate,1,11,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0216,Social Sciences,Part-time,Commuter,Undergraduate,0,1,1,1,0,0,2,1,1,1,0,0,,1
+SYN-0217,Business,Part-time,Commuter,Postgraduate,0,2,0,1,1,0,3,1,1,1,1,1,19.5,0
+SYN-0218,Computing,Full-time,Commuter,Foundation,1,15,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0219,Business,Part-time,Commuter,Undergraduate,1,7,1,1,1,0,0,1,0,0,0,0,,0
+SYN-0220,Health,Part-time,Residential,Postgraduate,0,2,1,0,1,1,3,0,1,0,0,0,,1
+SYN-0221,Computing,Full-time,Commuter,Undergraduate,1,12,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0222,Health,Full-time,Residential,Undergraduate,1,4,0,1,1,1,1,0,1,0,0,0,,0
+SYN-0223,Engineering,Full-time,Commuter,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0224,Computing,Full-time,Commuter,Postgraduate,1,8,1,0,0,0,1,1,0,0,0,0,,1
+SYN-0225,Engineering,Full-time,Residential,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0226,Computing,Full-time,Commuter,Undergraduate,1,3,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0227,Health,Full-time,Commuter,Foundation,0,3,1,1,0,0,1,1,0,0,0,0,,1
+SYN-0228,Computing,Part-time,Commuter,Undergraduate,1,3,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0229,Engineering,Full-time,Commuter,Undergraduate,1,12,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0230,Computing,Full-time,Commuter,Undergraduate,0,1,0,1,0,0,3,1,1,1,1,1,26.9,1
+SYN-0231,Health,Full-time,Residential,Undergraduate,1,16,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0232,Engineering,Part-time,Commuter,Undergraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0233,Computing,Part-time,Residential,Undergraduate,1,8,0,1,0,0,1,1,0,0,0,0,,0
+SYN-0234,Health,Full-time,Residential,Undergraduate,1,11,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0235,Social Sciences,Part-time,Residential,Undergraduate,1,10,1,1,0,0,0,1,0,0,0,0,,0
+SYN-0236,Computing,Full-time,Commuter,Undergraduate,1,4,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0237,Social Sciences,Full-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0238,Engineering,Full-time,Residential,Undergraduate,1,13,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0239,Computing,Full-time,Commuter,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0240,Health,Full-time,Residential,Undergraduate,1,7,1,1,0,1,0,1,1,1,1,1,14.0,1
+SYN-0241,Health,Full-time,Residential,Undergraduate,1,8,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0242,Engineering,Full-time,Commuter,Undergraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0243,Business,Full-time,Commuter,Undergraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0244,Business,Part-time,Commuter,Undergraduate,1,5,0,0,0,0,2,1,1,0,0,0,,1
+SYN-0245,Social Sciences,Full-time,Commuter,Postgraduate,0,18,1,1,0,0,1,1,0,0,0,0,,1
+SYN-0246,Social Sciences,Part-time,Commuter,Undergraduate,0,5,1,1,0,0,1,1,0,0,0,0,,1
+SYN-0247,Business,Full-time,Residential,Postgraduate,1,18,1,1,0,0,0,1,0,0,0,0,,0
+SYN-0248,Health,Part-time,Commuter,Undergraduate,1,4,0,0,1,1,2,1,1,1,1,1,16.7,0
+SYN-0249,Computing,Full-time,Residential,Postgraduate,0,5,0,0,0,0,3,1,1,1,1,1,11.0,1
+SYN-0250,Social Sciences,Full-time,Commuter,Foundation,1,7,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0251,Computing,Full-time,Residential,Undergraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0252,Social Sciences,Full-time,Commuter,Undergraduate,1,4,1,1,0,1,0,1,1,1,1,1,18.6,1
+SYN-0253,Social Sciences,Full-time,Residential,Undergraduate,1,5,0,0,0,1,2,1,1,1,1,1,33.1,0
+SYN-0254,Business,Part-time,Commuter,Undergraduate,1,3,0,1,0,1,1,1,1,0,0,0,,0
+SYN-0255,Business,Full-time,Commuter,Postgraduate,1,6,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0256,Computing,Full-time,Residential,Undergraduate,1,8,1,1,0,1,0,1,1,1,0,0,,0
+SYN-0257,Computing,Full-time,Residential,Undergraduate,1,6,1,0,0,0,1,1,0,0,0,0,,0
+SYN-0258,Social Sciences,Part-time,Commuter,Postgraduate,0,3,0,0,0,0,3,1,1,1,1,1,73.6,0
+SYN-0259,Business,Full-time,Commuter,Foundation,1,16,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0260,Engineering,Full-time,Residential,Postgraduate,1,4,1,1,0,1,0,1,1,1,1,1,17.2,1
+SYN-0261,Social Sciences,Part-time,Commuter,Undergraduate,1,4,1,1,0,0,0,1,0,0,0,0,,0
+SYN-0262,Social Sciences,Part-time,Commuter,Postgraduate,0,2,1,0,0,0,3,1,1,1,0,0,,1
+SYN-0263,Social Sciences,Full-time,Commuter,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0264,Social Sciences,Full-time,Residential,Undergraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0265,Business,Part-time,Residential,Undergraduate,0,2,1,1,0,0,2,1,1,0,0,0,,1
+SYN-0266,Computing,Full-time,Residential,Undergraduate,1,4,1,1,1,1,0,1,1,1,1,1,16.5,1
+SYN-0267,Health,Full-time,Commuter,Postgraduate,1,5,1,1,0,0,0,0,0,0,0,0,,1
+SYN-0268,Business,Full-time,Commuter,Postgraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0269,Business,Full-time,Commuter,Undergraduate,1,3,1,1,0,1,0,1,1,0,0,0,,1
+SYN-0270,Engineering,Full-time,Residential,Postgraduate,0,17,1,1,1,1,1,1,1,1,1,1,21.2,1
+SYN-0271,Business,Full-time,Residential,Undergraduate,1,8,0,0,0,1,2,1,1,1,0,0,,1
+SYN-0272,Business,Full-time,Residential,Undergraduate,1,16,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0273,Business,Full-time,Residential,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0274,Business,Full-time,Commuter,Postgraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0275,Social Sciences,Full-time,Residential,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0276,Computing,Part-time,Commuter,Undergraduate,1,13,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0277,Engineering,Full-time,Residential,Undergraduate,1,8,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0278,Social Sciences,Part-time,Commuter,Postgraduate,1,5,0,0,0,0,2,1,1,1,0,0,,1
+SYN-0279,Computing,Part-time,Residential,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,0
+SYN-0280,Engineering,Full-time,Commuter,Undergraduate,1,3,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0281,Engineering,Full-time,Commuter,Foundation,1,9,1,1,0,0,0,1,0,0,0,0,,0
+SYN-0282,Health,Full-time,Commuter,Undergraduate,1,18,1,1,0,1,0,1,1,1,0,0,,1
+SYN-0283,Business,Full-time,Residential,Undergraduate,1,6,0,1,1,1,1,0,1,0,0,0,,1
+SYN-0284,Computing,Full-time,Residential,Undergraduate,1,10,1,1,1,1,0,1,1,1,1,0,13.1,1
+SYN-0285,Health,Full-time,Residential,Undergraduate,1,3,1,1,0,0,0,0,0,0,0,0,,1
+SYN-0286,Engineering,Part-time,Residential,Postgraduate,0,2,0,1,0,1,3,1,1,1,0,0,,1
+SYN-0287,Business,Part-time,Commuter,Postgraduate,1,15,1,1,0,0,0,0,0,0,0,0,,1
+SYN-0288,Engineering,Part-time,Commuter,Undergraduate,1,3,1,1,0,1,0,1,1,0,0,0,,1
+SYN-0289,Engineering,Full-time,Commuter,Undergraduate,1,15,1,1,0,0,0,0,0,0,0,0,,1
+SYN-0290,Health,Full-time,Commuter,Postgraduate,0,10,1,1,1,0,1,1,0,0,0,0,,0
+SYN-0291,Computing,Full-time,Residential,Undergraduate,1,11,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0292,Health,Full-time,Residential,Undergraduate,1,9,1,0,0,0,1,1,0,0,0,0,,1
+SYN-0293,Computing,Full-time,Commuter,Undergraduate,1,5,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0294,Computing,Full-time,Residential,Undergraduate,1,3,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0295,Health,Full-time,Commuter,Undergraduate,0,1,1,0,0,1,3,1,1,1,0,0,,0
+SYN-0296,Engineering,Part-time,Commuter,Undergraduate,1,10,1,0,0,0,1,1,0,0,0,0,,1
+SYN-0297,Computing,Full-time,Residential,Postgraduate,0,2,0,1,0,0,3,0,1,0,0,0,,0
+SYN-0298,Business,Full-time,Commuter,Undergraduate,1,9,1,1,0,1,0,0,1,0,0,0,,1
+SYN-0299,Health,Full-time,Commuter,Postgraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0300,Health,Full-time,Residential,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0301,Health,Full-time,Commuter,Postgraduate,1,6,0,1,0,1,1,1,1,1,1,1,8.3,1
+SYN-0302,Social Sciences,Part-time,Commuter,Undergraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0303,Engineering,Part-time,Commuter,Undergraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0304,Computing,Full-time,Commuter,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0305,Health,Full-time,Residential,Undergraduate,0,3,0,0,1,0,3,1,1,0,0,0,,1
+SYN-0306,Computing,Part-time,Residential,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0307,Business,Part-time,Residential,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0308,Computing,Full-time,Residential,Undergraduate,0,2,1,1,0,0,2,0,1,0,0,0,,1
+SYN-0309,Health,Full-time,Commuter,Postgraduate,0,2,1,1,0,1,2,1,1,1,1,1,17.1,1
+SYN-0310,Engineering,Full-time,Commuter,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0311,Business,Full-time,Commuter,Postgraduate,1,6,0,1,1,1,1,1,1,1,1,0,11.3,0
+SYN-0312,Computing,Full-time,Commuter,Undergraduate,0,9,1,1,0,0,1,0,0,0,0,0,,1
+SYN-0313,Engineering,Full-time,Commuter,Undergraduate,1,6,0,0,0,0,2,1,1,1,0,0,,1
+SYN-0314,Social Sciences,Full-time,Residential,Postgraduate,1,10,1,1,1,1,0,1,1,1,1,1,12.0,1
+SYN-0315,Computing,Full-time,Commuter,Postgraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0316,Engineering,Full-time,Commuter,Undergraduate,1,5,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0317,Engineering,Full-time,Commuter,Undergraduate,1,6,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0318,Business,Full-time,Commuter,Undergraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0319,Business,Full-time,Commuter,Undergraduate,1,9,1,1,1,1,0,1,1,1,0,0,,1
+SYN-0320,Social Sciences,Full-time,Residential,Undergraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0321,Social Sciences,Part-time,Commuter,Postgraduate,1,9,1,1,1,1,0,1,1,1,0,0,,1
+SYN-0322,Computing,Full-time,Commuter,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,0
+SYN-0323,Health,Part-time,Residential,Undergraduate,1,7,1,1,0,1,0,1,1,1,1,1,36.7,1
+SYN-0324,Health,Full-time,Commuter,Postgraduate,1,11,1,1,0,0,0,1,0,0,0,0,,0
+SYN-0325,Health,Full-time,Commuter,Foundation,1,4,0,0,0,0,2,1,1,1,0,0,,1
+SYN-0326,Social Sciences,Full-time,Residential,Undergraduate,1,11,0,0,1,0,2,1,1,1,0,0,,1
+SYN-0327,Business,Part-time,Residential,Undergraduate,0,6,1,1,1,0,1,1,0,0,0,0,,1
+SYN-0328,Business,Full-time,Commuter,Undergraduate,1,10,1,0,0,0,1,0,0,0,0,0,,1
+SYN-0329,Health,Full-time,Residential,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0330,Business,Part-time,Commuter,Undergraduate,0,4,1,0,0,0,2,1,1,0,0,0,,1
+SYN-0331,Computing,Full-time,Residential,Postgraduate,1,8,1,1,1,1,0,0,1,0,0,0,,1
+SYN-0332,Engineering,Full-time,Commuter,Postgraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0333,Health,Full-time,Commuter,Undergraduate,1,5,1,1,1,1,0,1,1,1,1,1,10.4,1
+SYN-0334,Social Sciences,Part-time,Commuter,Foundation,1,14,1,1,0,0,0,0,0,0,0,0,,1
+SYN-0335,Computing,Part-time,Commuter,Foundation,1,8,1,0,0,0,1,1,0,0,0,0,,1
+SYN-0336,Computing,Part-time,Commuter,Undergraduate,0,8,0,1,0,0,2,1,1,1,0,0,,1
+SYN-0337,Health,Full-time,Commuter,Postgraduate,1,8,1,1,0,1,0,1,1,1,1,1,34.2,1
+SYN-0338,Business,Full-time,Commuter,Foundation,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0339,Business,Part-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0340,Social Sciences,Part-time,Commuter,Undergraduate,1,6,1,0,1,0,1,1,0,0,0,0,,1
+SYN-0341,Health,Full-time,Residential,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0342,Social Sciences,Full-time,Commuter,Undergraduate,0,15,1,1,0,0,1,0,0,0,0,0,,1
+SYN-0343,Social Sciences,Full-time,Residential,Postgraduate,1,8,1,1,0,1,0,1,1,1,1,1,21.5,1
+SYN-0344,Health,Full-time,Commuter,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,0
+SYN-0345,Business,Full-time,Residential,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0346,Business,Full-time,Commuter,Undergraduate,0,10,1,1,0,0,1,1,0,0,0,0,,1
+SYN-0347,Business,Full-time,Commuter,Undergraduate,1,4,0,1,1,1,1,1,1,1,0,0,,1
+SYN-0348,Computing,Full-time,Commuter,Undergraduate,1,8,1,0,0,0,1,1,0,0,0,0,,1
+SYN-0349,Business,Full-time,Commuter,Foundation,1,8,1,1,1,1,0,0,1,0,0,0,,1
+SYN-0350,Business,Full-time,Commuter,Postgraduate,1,10,0,1,0,0,1,1,0,0,0,0,,0
+SYN-0351,Social Sciences,Full-time,Commuter,Undergraduate,1,4,1,0,1,0,1,1,0,0,0,0,,1
+SYN-0352,Business,Part-time,Commuter,Undergraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0353,Social Sciences,Full-time,Commuter,Undergraduate,1,8,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0354,Health,Full-time,Commuter,Undergraduate,1,7,1,1,0,1,0,1,1,1,1,0,5.4,1
+SYN-0355,Engineering,Full-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0356,Business,Full-time,Commuter,Undergraduate,1,9,1,1,0,1,0,1,1,1,1,1,6.8,1
+SYN-0357,Social Sciences,Full-time,Residential,Undergraduate,1,3,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0358,Engineering,Full-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0359,Computing,Part-time,Commuter,Postgraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0360,Health,Full-time,Commuter,Postgraduate,0,1,1,1,1,0,2,1,1,0,0,0,,1
+SYN-0361,Health,Full-time,Commuter,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0362,Business,Part-time,Commuter,Postgraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0363,Health,Part-time,Residential,Undergraduate,1,11,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0364,Engineering,Full-time,Residential,Undergraduate,1,10,1,1,0,0,0,0,0,0,0,0,,1
+SYN-0365,Computing,Full-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0366,Business,Full-time,Commuter,Postgraduate,0,1,0,0,1,0,4,1,1,1,1,1,24.5,1
+SYN-0367,Engineering,Full-time,Commuter,Undergraduate,1,7,1,1,0,0,0,0,0,0,0,0,,1
+SYN-0368,Engineering,Full-time,Commuter,Undergraduate,0,9,1,1,1,1,1,1,1,1,1,1,13.1,1
+SYN-0369,Health,Full-time,Residential,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0370,Business,Full-time,Commuter,Postgraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0371,Business,Full-time,Commuter,Undergraduate,0,2,0,0,0,0,4,1,1,1,1,1,12.7,1
+SYN-0372,Computing,Full-time,Commuter,Undergraduate,1,16,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0373,Computing,Full-time,Commuter,Undergraduate,1,8,1,1,0,0,0,0,0,0,0,0,,1
+SYN-0374,Computing,Full-time,Commuter,Postgraduate,1,11,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0375,Business,Full-time,Residential,Undergraduate,1,6,1,1,1,1,0,1,1,1,1,1,19.3,1
+SYN-0376,Health,Full-time,Commuter,Undergraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0377,Business,Full-time,Commuter,Undergraduate,0,8,0,1,0,1,2,1,1,1,1,1,8.5,1
+SYN-0378,Computing,Part-time,Commuter,Undergraduate,1,3,1,0,0,0,1,1,0,0,0,0,,1
+SYN-0379,Business,Full-time,Residential,Postgraduate,1,3,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0380,Computing,Full-time,Commuter,Undergraduate,0,2,0,1,0,0,3,1,1,0,0,0,,0
+SYN-0381,Engineering,Full-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0382,Computing,Full-time,Commuter,Undergraduate,1,10,0,0,1,0,2,1,1,0,0,0,,1
+SYN-0383,Engineering,Full-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0384,Social Sciences,Full-time,Commuter,Undergraduate,1,15,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0385,Health,Full-time,Residential,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0386,Computing,Part-time,Commuter,Undergraduate,1,9,1,1,0,0,0,0,0,0,0,0,,1
+SYN-0387,Engineering,Full-time,Commuter,Undergraduate,1,3,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0388,Engineering,Full-time,Residential,Postgraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0389,Social Sciences,Full-time,Commuter,Undergraduate,0,4,0,0,1,0,3,1,1,1,0,0,,0
+SYN-0390,Social Sciences,Full-time,Commuter,Postgraduate,1,9,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0391,Business,Full-time,Residential,Undergraduate,1,5,1,1,0,0,0,0,0,0,0,0,,1
+SYN-0392,Business,Full-time,Residential,Undergraduate,1,16,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0393,Computing,Full-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0394,Business,Full-time,Commuter,Postgraduate,1,4,1,1,0,1,0,1,1,1,1,1,17.8,1
+SYN-0395,Engineering,Full-time,Commuter,Undergraduate,1,5,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0396,Computing,Full-time,Residential,Postgraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0397,Business,Full-time,Residential,Postgraduate,1,8,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0398,Social Sciences,Full-time,Commuter,Undergraduate,1,12,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0399,Health,Full-time,Commuter,Undergraduate,1,4,0,1,0,0,1,1,0,0,0,0,,0
+SYN-0400,Business,Full-time,Residential,Undergraduate,0,7,0,1,1,0,2,1,1,0,0,0,,1
+SYN-0401,Business,Full-time,Residential,Postgraduate,1,8,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0402,Computing,Full-time,Residential,Undergraduate,1,6,1,1,0,1,0,1,1,0,0,0,,1
+SYN-0403,Computing,Full-time,Residential,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0404,Engineering,Part-time,Residential,Postgraduate,0,6,1,0,0,1,2,1,1,0,0,0,,0
+SYN-0405,Health,Full-time,Commuter,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0406,Computing,Full-time,Commuter,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,0
+SYN-0407,Social Sciences,Part-time,Commuter,Undergraduate,0,5,1,1,0,0,1,1,0,0,0,0,,1
+SYN-0408,Social Sciences,Full-time,Commuter,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,0
+SYN-0409,Business,Full-time,Residential,Postgraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0410,Engineering,Part-time,Residential,Undergraduate,1,5,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0411,Health,Full-time,Commuter,Undergraduate,1,3,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0412,Health,Part-time,Residential,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0413,Health,Part-time,Commuter,Undergraduate,0,5,0,1,0,0,2,1,1,1,0,0,,1
+SYN-0414,Engineering,Full-time,Commuter,Undergraduate,0,12,0,1,0,0,2,1,1,1,0,0,,1
+SYN-0415,Computing,Full-time,Residential,Undergraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0416,Computing,Full-time,Residential,Foundation,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0417,Computing,Full-time,Commuter,Foundation,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0418,Health,Full-time,Commuter,Undergraduate,1,7,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0419,Business,Full-time,Residential,Undergraduate,0,5,1,1,0,0,1,1,0,0,0,0,,1
+SYN-0420,Social Sciences,Full-time,Commuter,Postgraduate,1,5,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0421,Engineering,Full-time,Residential,Undergraduate,1,5,1,1,0,0,0,0,0,0,0,0,,1
+SYN-0422,Business,Full-time,Commuter,Undergraduate,1,4,0,0,0,0,2,1,1,1,1,1,19.9,1
+SYN-0423,Business,Full-time,Residential,Undergraduate,1,12,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0424,Computing,Full-time,Commuter,Undergraduate,1,4,1,1,0,0,0,1,0,0,0,0,,0
+SYN-0425,Computing,Part-time,Commuter,Undergraduate,1,6,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0426,Social Sciences,Part-time,Commuter,Foundation,1,8,1,0,0,0,1,1,0,0,0,0,,1
+SYN-0427,Computing,Full-time,Residential,Undergraduate,0,5,1,1,0,0,1,1,0,0,0,0,,1
+SYN-0428,Business,Full-time,Commuter,Undergraduate,1,4,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0429,Business,Full-time,Commuter,Postgraduate,1,12,0,0,0,0,2,1,1,0,0,0,,0
+SYN-0430,Engineering,Full-time,Commuter,Undergraduate,1,4,1,1,1,1,0,1,1,1,0,0,,1
+SYN-0431,Computing,Full-time,Commuter,Postgraduate,1,9,1,1,0,0,0,1,0,0,0,0,,0
+SYN-0432,Health,Part-time,Commuter,Postgraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0433,Health,Full-time,Residential,Undergraduate,1,12,0,1,1,0,1,1,0,0,0,0,,1
+SYN-0434,Engineering,Full-time,Residential,Postgraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0435,Computing,Part-time,Residential,Undergraduate,0,1,0,1,0,0,3,1,1,1,1,1,25.0,1
+SYN-0436,Computing,Full-time,Commuter,Undergraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0437,Business,Part-time,Residential,Undergraduate,0,3,0,1,0,0,2,1,1,1,1,1,26.9,0
+SYN-0438,Health,Full-time,Commuter,Undergraduate,1,14,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0439,Engineering,Full-time,Commuter,Postgraduate,1,10,0,1,1,0,1,1,0,0,0,0,,1
+SYN-0440,Computing,Full-time,Commuter,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0441,Social Sciences,Part-time,Commuter,Undergraduate,1,9,1,0,0,0,1,1,0,0,0,0,,1
+SYN-0442,Engineering,Full-time,Residential,Undergraduate,0,0,0,1,0,0,3,1,1,1,1,1,32.1,1
+SYN-0443,Health,Full-time,Residential,Postgraduate,0,3,0,0,1,1,3,1,1,0,0,0,,1
+SYN-0444,Health,Full-time,Residential,Undergraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0445,Computing,Full-time,Residential,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0446,Business,Part-time,Commuter,Undergraduate,0,4,0,0,0,0,3,1,1,1,1,0,25.0,1
+SYN-0447,Social Sciences,Full-time,Commuter,Undergraduate,1,6,1,1,1,1,0,1,1,1,1,1,25.5,1
+SYN-0448,Computing,Full-time,Commuter,Undergraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0449,Health,Part-time,Residential,Foundation,0,2,0,0,0,0,4,1,1,1,1,1,13.7,0
+SYN-0450,Social Sciences,Full-time,Commuter,Undergraduate,0,5,1,0,1,1,2,1,1,1,1,0,7.8,1
+SYN-0451,Business,Full-time,Residential,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,0
+SYN-0452,Engineering,Full-time,Commuter,Undergraduate,1,5,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0453,Business,Full-time,Commuter,Foundation,1,6,1,1,1,0,0,0,0,0,0,0,,1
+SYN-0454,Business,Full-time,Commuter,Undergraduate,1,12,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0455,Computing,Full-time,Commuter,Postgraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0456,Health,Full-time,Commuter,Undergraduate,1,3,1,1,0,1,0,1,1,0,0,0,,1
+SYN-0457,Health,Full-time,Residential,Postgraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0458,Computing,Part-time,Residential,Foundation,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0459,Health,Full-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0460,Computing,Full-time,Commuter,Foundation,1,13,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0461,Engineering,Full-time,Commuter,Undergraduate,1,7,1,1,1,1,0,1,1,1,0,0,,1
+SYN-0462,Health,Part-time,Commuter,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0463,Computing,Full-time,Residential,Postgraduate,1,6,0,1,0,1,1,1,1,1,0,0,,1
+SYN-0464,Computing,Full-time,Residential,Postgraduate,1,4,0,1,0,1,1,1,1,0,0,0,,1
+SYN-0465,Business,Full-time,Residential,Undergraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0466,Computing,Part-time,Commuter,Undergraduate,0,3,1,1,0,1,1,1,1,1,1,1,23.3,1
+SYN-0467,Computing,Full-time,Commuter,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0468,Engineering,Part-time,Residential,Undergraduate,1,7,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0469,Social Sciences,Part-time,Commuter,Postgraduate,1,5,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0470,Computing,Full-time,Residential,Postgraduate,0,2,1,0,0,0,3,1,1,1,1,1,45.4,1
+SYN-0471,Engineering,Full-time,Commuter,Foundation,1,9,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0472,Health,Full-time,Commuter,Foundation,0,13,0,1,0,0,2,1,1,1,0,0,,1
+SYN-0473,Business,Full-time,Commuter,Postgraduate,0,12,0,1,0,0,2,0,1,0,0,0,,1
+SYN-0474,Social Sciences,Part-time,Commuter,Postgraduate,0,3,0,1,1,1,2,1,1,1,1,1,4.1,1
+SYN-0475,Computing,Full-time,Commuter,Undergraduate,1,7,1,1,1,1,0,1,1,0,0,0,,1
+SYN-0476,Engineering,Part-time,Residential,Undergraduate,1,7,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0477,Health,Full-time,Commuter,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0478,Health,Full-time,Residential,Undergraduate,0,4,0,0,0,0,3,1,1,1,0,0,,1
+SYN-0479,Business,Full-time,Commuter,Postgraduate,1,9,0,1,1,0,1,1,0,0,0,0,,0
+SYN-0480,Business,Full-time,Commuter,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,0
+SYN-0481,Computing,Full-time,Commuter,Undergraduate,1,11,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0482,Social Sciences,Full-time,Commuter,Postgraduate,1,7,1,1,1,1,0,1,1,1,1,0,17.9,1
+SYN-0483,Engineering,Full-time,Residential,Undergraduate,1,3,0,1,0,1,1,1,1,1,1,1,6.3,1
+SYN-0484,Business,Full-time,Commuter,Undergraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0485,Health,Full-time,Residential,Undergraduate,1,4,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0486,Health,Full-time,Commuter,Postgraduate,1,7,1,0,0,0,1,1,0,0,0,0,,1
+SYN-0487,Social Sciences,Full-time,Commuter,Postgraduate,1,14,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0488,Computing,Part-time,Residential,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0489,Business,Full-time,Commuter,Postgraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0490,Business,Full-time,Commuter,Undergraduate,1,7,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0491,Business,Full-time,Commuter,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0492,Health,Part-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0493,Business,Full-time,Commuter,Postgraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0494,Computing,Full-time,Commuter,Foundation,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0495,Computing,Full-time,Residential,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0496,Health,Part-time,Commuter,Foundation,1,8,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0497,Computing,Full-time,Commuter,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0498,Computing,Full-time,Residential,Undergraduate,1,4,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0499,Engineering,Full-time,Residential,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0500,Business,Part-time,Commuter,Postgraduate,0,5,1,1,0,0,1,1,0,0,0,0,,1
+SYN-0501,Business,Full-time,Residential,Postgraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0502,Business,Full-time,Commuter,Foundation,1,11,1,1,1,1,0,0,1,0,0,0,,1
+SYN-0503,Engineering,Full-time,Commuter,Postgraduate,1,4,0,1,1,0,1,1,0,0,0,0,,1
+SYN-0504,Computing,Full-time,Commuter,Undergraduate,1,11,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0505,Computing,Full-time,Commuter,Foundation,1,6,0,0,1,1,2,0,1,0,0,0,,0
+SYN-0506,Engineering,Full-time,Commuter,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0507,Social Sciences,Full-time,Residential,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0508,Health,Full-time,Commuter,Foundation,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0509,Business,Full-time,Residential,Undergraduate,0,12,0,1,0,0,2,1,1,1,0,0,,1
+SYN-0510,Social Sciences,Full-time,Residential,Undergraduate,1,7,0,0,0,1,2,1,1,0,0,0,,0
+SYN-0511,Computing,Full-time,Commuter,Postgraduate,1,5,1,1,0,0,0,0,0,0,0,0,,1
+SYN-0512,Social Sciences,Part-time,Commuter,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0513,Engineering,Full-time,Commuter,Postgraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0514,Business,Full-time,Commuter,Undergraduate,1,9,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0515,Business,Part-time,Residential,Undergraduate,1,5,1,1,1,1,0,1,1,1,1,1,33.1,0
+SYN-0516,Health,Part-time,Commuter,Undergraduate,0,10,1,0,1,1,2,1,1,1,1,1,14.3,1
+SYN-0517,Social Sciences,Full-time,Residential,Undergraduate,0,1,1,1,0,0,2,1,1,1,1,0,23.6,1
+SYN-0518,Social Sciences,Full-time,Commuter,Undergraduate,0,6,1,1,1,1,1,1,1,0,0,0,,1
+SYN-0519,Health,Full-time,Commuter,Undergraduate,0,4,1,1,1,0,1,1,0,0,0,0,,1
+SYN-0520,Engineering,Full-time,Commuter,Postgraduate,1,12,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0521,Health,Full-time,Residential,Postgraduate,1,7,1,1,1,1,0,1,1,1,1,1,17.4,1
+SYN-0522,Health,Full-time,Residential,Undergraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0523,Computing,Part-time,Residential,Foundation,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0524,Computing,Part-time,Residential,Undergraduate,1,4,0,1,1,0,1,1,0,0,0,0,,0
+SYN-0525,Business,Full-time,Commuter,Undergraduate,0,3,1,1,0,0,1,1,0,0,0,0,,0
+SYN-0526,Social Sciences,Full-time,Residential,Undergraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0527,Health,Full-time,Commuter,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0528,Social Sciences,Part-time,Commuter,Undergraduate,1,7,0,1,0,0,1,1,0,0,0,0,,0
+SYN-0529,Computing,Full-time,Residential,Foundation,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0530,Engineering,Full-time,Commuter,Postgraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0531,Social Sciences,Full-time,Residential,Undergraduate,1,4,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0532,Computing,Full-time,Commuter,Undergraduate,0,2,1,0,0,0,3,1,1,1,1,1,12.2,0
+SYN-0533,Engineering,Full-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0534,Computing,Full-time,Commuter,Postgraduate,1,8,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0535,Health,Full-time,Commuter,Undergraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0536,Business,Full-time,Commuter,Undergraduate,0,6,1,1,1,0,1,1,0,0,0,0,,0
+SYN-0537,Computing,Full-time,Commuter,Postgraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0538,Business,Full-time,Commuter,Foundation,1,18,1,1,0,0,0,1,0,0,0,0,,0
+SYN-0539,Business,Part-time,Commuter,Foundation,1,6,1,0,0,0,1,1,0,0,0,0,,1
+SYN-0540,Business,Full-time,Commuter,Undergraduate,1,8,1,1,1,1,0,1,1,1,1,1,10.7,1
+SYN-0541,Business,Full-time,Commuter,Postgraduate,1,17,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0542,Health,Full-time,Commuter,Undergraduate,0,8,1,1,0,0,1,1,0,0,0,0,,0
+SYN-0543,Business,Full-time,Commuter,Postgraduate,1,5,1,1,0,1,0,1,1,1,0,0,,1
+SYN-0544,Computing,Full-time,Commuter,Undergraduate,0,8,1,1,0,0,1,1,0,0,0,0,,1
+SYN-0545,Business,Full-time,Commuter,Undergraduate,0,5,1,0,1,1,2,1,1,1,1,1,16.1,1
+SYN-0546,Engineering,Part-time,Residential,Postgraduate,0,0,1,1,0,0,2,1,1,0,0,0,,1
+SYN-0547,Engineering,Full-time,Residential,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0548,Health,Full-time,Residential,Undergraduate,1,11,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0549,Computing,Part-time,Residential,Undergraduate,0,4,0,1,0,0,2,1,1,1,1,1,10.7,0
+SYN-0550,Engineering,Full-time,Commuter,Postgraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0551,Engineering,Part-time,Residential,Undergraduate,1,5,0,0,0,0,2,1,1,1,0,0,,1
+SYN-0552,Social Sciences,Full-time,Commuter,Undergraduate,0,4,1,1,0,1,1,1,1,1,1,0,23.3,1
+SYN-0553,Engineering,Full-time,Commuter,Undergraduate,1,10,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0554,Engineering,Full-time,Commuter,Undergraduate,0,1,1,0,0,0,3,1,1,1,0,0,,0
+SYN-0555,Health,Full-time,Commuter,Undergraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0556,Engineering,Full-time,Commuter,Foundation,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0557,Computing,Full-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,0
+SYN-0558,Computing,Full-time,Commuter,Undergraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0559,Social Sciences,Full-time,Residential,Postgraduate,1,4,0,1,1,1,1,1,1,1,0,0,,1
+SYN-0560,Social Sciences,Part-time,Commuter,Postgraduate,0,4,0,0,1,1,3,1,1,1,1,1,9.1,1
+SYN-0561,Business,Full-time,Residential,Postgraduate,1,4,1,0,0,0,1,1,0,0,0,0,,1
+SYN-0562,Health,Full-time,Commuter,Undergraduate,1,4,0,1,0,0,1,1,0,0,0,0,,0
+SYN-0563,Health,Full-time,Commuter,Undergraduate,0,8,0,1,0,0,2,1,1,1,1,1,7.7,1
+SYN-0564,Engineering,Part-time,Residential,Foundation,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0565,Business,Full-time,Residential,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,0
+SYN-0566,Computing,Part-time,Commuter,Postgraduate,1,7,1,1,0,1,0,1,1,1,0,0,,1
+SYN-0567,Health,Full-time,Commuter,Undergraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0568,Business,Part-time,Residential,Postgraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0569,Social Sciences,Full-time,Commuter,Undergraduate,1,9,0,0,0,0,2,1,1,1,0,0,,1
+SYN-0570,Health,Full-time,Commuter,Undergraduate,0,0,0,1,0,0,3,1,1,1,1,1,19.3,1
+SYN-0571,Social Sciences,Full-time,Commuter,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0572,Social Sciences,Part-time,Commuter,Postgraduate,1,10,1,1,0,0,0,1,0,0,0,0,,0
+SYN-0573,Engineering,Full-time,Residential,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0574,Engineering,Full-time,Commuter,Undergraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0575,Social Sciences,Full-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0576,Business,Part-time,Commuter,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0577,Engineering,Full-time,Commuter,Undergraduate,1,11,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0578,Health,Full-time,Residential,Postgraduate,0,8,1,0,0,0,2,1,1,0,0,0,,1
+SYN-0579,Social Sciences,Part-time,Residential,Undergraduate,1,16,1,1,0,1,0,1,1,1,1,0,5.2,1
+SYN-0580,Business,Full-time,Commuter,Undergraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0581,Social Sciences,Full-time,Commuter,Postgraduate,1,18,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0582,Social Sciences,Full-time,Residential,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0583,Business,Full-time,Commuter,Undergraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0584,Engineering,Full-time,Commuter,Undergraduate,1,4,0,1,1,0,1,1,0,0,0,0,,1
+SYN-0585,Health,Full-time,Commuter,Undergraduate,0,2,0,1,1,1,3,1,1,1,1,1,10.4,1
+SYN-0586,Engineering,Full-time,Commuter,Undergraduate,1,11,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0587,Social Sciences,Part-time,Commuter,Undergraduate,1,6,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0588,Engineering,Part-time,Commuter,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,0
+SYN-0589,Health,Part-time,Commuter,Undergraduate,1,14,1,1,1,0,0,1,0,0,0,0,,0
+SYN-0590,Health,Part-time,Residential,Undergraduate,0,2,1,0,1,1,3,1,1,0,0,0,,1
+SYN-0591,Business,Full-time,Commuter,Undergraduate,0,4,1,0,1,0,2,1,1,0,0,0,,0
+SYN-0592,Health,Full-time,Commuter,Undergraduate,1,5,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0593,Health,Full-time,Commuter,Undergraduate,1,4,1,1,0,1,0,1,1,1,1,1,47.9,1
+SYN-0594,Health,Part-time,Commuter,Undergraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0595,Health,Full-time,Commuter,Undergraduate,1,7,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0596,Business,Full-time,Commuter,Undergraduate,1,14,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0597,Social Sciences,Full-time,Commuter,Foundation,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0598,Social Sciences,Full-time,Residential,Postgraduate,1,9,1,1,0,0,0,0,0,0,0,0,,1
+SYN-0599,Engineering,Full-time,Residential,Foundation,1,12,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0600,Social Sciences,Full-time,Commuter,Foundation,0,6,1,1,1,0,1,1,0,0,0,0,,1
+SYN-0601,Social Sciences,Full-time,Residential,Postgraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0602,Health,Full-time,Commuter,Foundation,1,5,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0603,Business,Full-time,Commuter,Postgraduate,1,4,1,1,1,1,0,1,1,1,1,1,27.9,1
+SYN-0604,Health,Full-time,Commuter,Postgraduate,0,2,1,0,1,0,3,1,1,0,0,0,,0
+SYN-0605,Engineering,Part-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0606,Computing,Part-time,Commuter,Undergraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0607,Engineering,Full-time,Residential,Undergraduate,1,3,0,1,0,0,1,0,0,0,0,0,,1
+SYN-0608,Computing,Full-time,Residential,Undergraduate,1,10,1,0,0,1,1,1,1,1,1,0,18.3,1
+SYN-0609,Computing,Full-time,Commuter,Undergraduate,1,6,0,1,0,0,1,0,0,0,0,0,,1
+SYN-0610,Business,Full-time,Commuter,Postgraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0611,Computing,Full-time,Residential,Postgraduate,1,3,1,1,1,0,0,0,0,0,0,0,,1
+SYN-0612,Health,Full-time,Commuter,Postgraduate,0,4,1,1,0,0,1,1,0,0,0,0,,0
+SYN-0613,Business,Full-time,Commuter,Undergraduate,0,11,1,1,0,0,1,1,0,0,0,0,,1
+SYN-0614,Business,Full-time,Commuter,Undergraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0615,Health,Full-time,Residential,Undergraduate,0,7,1,1,0,0,1,1,0,0,0,0,,1
+SYN-0616,Computing,Full-time,Commuter,Undergraduate,1,9,0,1,1,0,1,1,0,0,0,0,,1
+SYN-0617,Engineering,Full-time,Commuter,Undergraduate,1,6,0,0,0,0,2,1,1,1,1,1,7.5,0
+SYN-0618,Engineering,Full-time,Commuter,Undergraduate,0,4,1,1,0,0,1,1,0,0,0,0,,1
+SYN-0619,Health,Full-time,Commuter,Undergraduate,0,4,0,0,1,0,3,1,1,1,0,0,,0
+SYN-0620,Computing,Full-time,Commuter,Postgraduate,1,13,1,1,0,0,0,0,0,0,0,0,,1
+SYN-0621,Social Sciences,Full-time,Commuter,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0622,Computing,Full-time,Residential,Undergraduate,1,7,1,1,0,0,0,0,0,0,0,0,,1
+SYN-0623,Computing,Full-time,Commuter,Undergraduate,0,7,1,0,0,0,2,1,1,1,0,0,,1
+SYN-0624,Social Sciences,Full-time,Residential,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0625,Social Sciences,Full-time,Commuter,Undergraduate,0,4,1,1,0,0,1,1,0,0,0,0,,1
+SYN-0626,Health,Full-time,Commuter,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0627,Computing,Full-time,Commuter,Undergraduate,0,4,0,0,1,1,3,1,1,1,1,1,11.2,1
+SYN-0628,Business,Full-time,Commuter,Undergraduate,1,10,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0629,Health,Full-time,Residential,Foundation,1,12,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0630,Health,Full-time,Residential,Postgraduate,1,4,0,0,0,1,2,1,1,1,1,1,7.0,1
+SYN-0631,Computing,Full-time,Commuter,Postgraduate,1,5,1,1,0,0,0,0,0,0,0,0,,1
+SYN-0632,Business,Full-time,Commuter,Undergraduate,0,18,1,1,0,0,1,1,0,0,0,0,,1
+SYN-0633,Health,Full-time,Commuter,Undergraduate,1,7,0,1,1,0,1,1,0,0,0,0,,1
+SYN-0634,Business,Part-time,Residential,Undergraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0635,Health,Full-time,Commuter,Undergraduate,1,4,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0636,Computing,Part-time,Commuter,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0637,Social Sciences,Full-time,Residential,Postgraduate,0,7,0,1,0,0,2,1,1,1,1,1,9.3,1
+SYN-0638,Social Sciences,Full-time,Residential,Undergraduate,1,8,1,1,0,1,0,1,1,0,0,0,,0
+SYN-0639,Computing,Part-time,Commuter,Foundation,0,2,1,0,1,1,3,1,1,1,1,1,13.1,1
+SYN-0640,Computing,Part-time,Commuter,Foundation,1,7,1,1,0,0,0,0,0,0,0,0,,1
+SYN-0641,Computing,Full-time,Commuter,Postgraduate,0,3,0,0,0,0,3,1,1,1,1,1,12.1,1
+SYN-0642,Business,Part-time,Commuter,Postgraduate,0,7,1,1,0,0,1,0,0,0,0,0,,0
+SYN-0643,Business,Full-time,Commuter,Foundation,1,11,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0644,Health,Full-time,Residential,Postgraduate,1,11,1,1,0,0,0,0,0,0,0,0,,1
+SYN-0645,Social Sciences,Part-time,Commuter,Undergraduate,1,16,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0646,Computing,Full-time,Residential,Undergraduate,1,4,0,1,1,1,1,1,1,1,1,0,14.1,1
+SYN-0647,Social Sciences,Full-time,Commuter,Undergraduate,1,12,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0648,Social Sciences,Full-time,Commuter,Postgraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0649,Business,Full-time,Commuter,Undergraduate,1,7,1,1,0,0,0,0,0,0,0,0,,1
+SYN-0650,Engineering,Full-time,Commuter,Postgraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0651,Business,Part-time,Residential,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0652,Social Sciences,Full-time,Residential,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0653,Health,Full-time,Residential,Undergraduate,0,9,1,1,1,1,1,1,1,1,0,0,,0
+SYN-0654,Engineering,Full-time,Commuter,Undergraduate,1,7,1,1,0,1,0,1,1,1,1,1,12.0,1
+SYN-0655,Social Sciences,Part-time,Residential,Foundation,1,5,0,0,0,0,2,1,1,1,1,0,8.4,1
+SYN-0656,Computing,Part-time,Residential,Undergraduate,1,8,1,1,1,1,0,1,1,1,1,1,15.3,1
+SYN-0657,Social Sciences,Part-time,Commuter,Undergraduate,0,8,1,1,0,0,1,1,0,0,0,0,,0
+SYN-0658,Health,Full-time,Residential,Postgraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0659,Engineering,Full-time,Residential,Undergraduate,1,14,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0660,Social Sciences,Part-time,Residential,Postgraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0661,Health,Full-time,Commuter,Undergraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0662,Computing,Full-time,Commuter,Undergraduate,1,6,1,1,0,1,0,1,1,1,1,1,38.2,1
+SYN-0663,Computing,Full-time,Residential,Postgraduate,0,3,1,0,0,0,2,1,1,0,0,0,,1
+SYN-0664,Business,Full-time,Commuter,Undergraduate,1,4,1,1,0,0,0,1,0,0,0,0,,0
+SYN-0665,Health,Full-time,Commuter,Undergraduate,0,3,0,1,1,0,2,1,1,1,0,0,,1
+SYN-0666,Health,Full-time,Commuter,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0667,Computing,Full-time,Commuter,Postgraduate,1,9,1,0,0,0,1,1,0,0,0,0,,1
+SYN-0668,Computing,Full-time,Commuter,Foundation,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0669,Engineering,Full-time,Commuter,Postgraduate,1,6,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0670,Business,Full-time,Commuter,Undergraduate,1,6,0,0,0,0,2,1,1,1,1,1,15.5,0
+SYN-0671,Engineering,Full-time,Commuter,Undergraduate,0,8,1,0,0,0,2,0,1,0,0,0,,0
+SYN-0672,Health,Full-time,Residential,Undergraduate,1,12,1,1,1,1,0,1,1,1,1,0,8.9,0
+SYN-0673,Engineering,Full-time,Commuter,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0674,Social Sciences,Full-time,Commuter,Postgraduate,0,15,1,1,1,0,1,1,0,0,0,0,,1
+SYN-0675,Engineering,Full-time,Commuter,Postgraduate,1,4,1,1,0,1,0,1,1,1,1,1,27.6,1
+SYN-0676,Social Sciences,Full-time,Commuter,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0677,Health,Part-time,Commuter,Postgraduate,0,2,1,1,0,0,2,1,1,1,0,0,,0
+SYN-0678,Engineering,Full-time,Commuter,Postgraduate,0,7,1,1,0,0,1,1,0,0,0,0,,0
+SYN-0679,Health,Full-time,Commuter,Undergraduate,0,2,0,0,0,0,4,1,1,1,1,1,26.9,1
+SYN-0680,Business,Full-time,Commuter,Undergraduate,1,7,1,1,0,1,0,1,1,1,1,1,46.1,1
+SYN-0681,Engineering,Full-time,Commuter,Undergraduate,0,8,1,1,1,0,1,1,0,0,0,0,,1
+SYN-0682,Computing,Full-time,Commuter,Undergraduate,0,4,0,1,1,1,2,1,1,1,1,1,17.0,0
+SYN-0683,Social Sciences,Part-time,Residential,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0684,Business,Full-time,Commuter,Undergraduate,1,12,1,1,1,1,0,1,1,1,1,1,14.7,1
+SYN-0685,Business,Full-time,Residential,Undergraduate,1,8,1,1,0,1,0,1,1,1,0,0,,1
+SYN-0686,Engineering,Full-time,Commuter,Undergraduate,0,8,1,0,1,0,2,1,1,1,1,0,15.0,0
+SYN-0687,Business,Part-time,Commuter,Undergraduate,1,11,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0688,Social Sciences,Part-time,Commuter,Undergraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0689,Business,Part-time,Commuter,Undergraduate,0,1,0,0,0,0,4,1,1,1,1,0,13.4,0
+SYN-0690,Business,Full-time,Commuter,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0691,Computing,Full-time,Commuter,Undergraduate,1,8,1,1,0,0,0,0,0,0,0,0,,0
+SYN-0692,Computing,Full-time,Commuter,Undergraduate,0,4,1,1,0,0,1,1,0,0,0,0,,1
+SYN-0693,Computing,Part-time,Commuter,Undergraduate,1,12,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0694,Engineering,Full-time,Commuter,Undergraduate,0,0,1,0,0,0,3,1,1,1,0,0,,0
+SYN-0695,Social Sciences,Full-time,Commuter,Undergraduate,1,7,1,0,0,0,1,1,0,0,0,0,,1
+SYN-0696,Business,Full-time,Commuter,Undergraduate,1,10,1,1,1,1,0,1,1,1,1,0,14.9,1
+SYN-0697,Business,Part-time,Commuter,Undergraduate,1,16,1,1,1,1,0,0,1,0,0,0,,1
+SYN-0698,Engineering,Part-time,Commuter,Undergraduate,1,5,0,0,0,0,2,1,1,1,0,0,,1
+SYN-0699,Engineering,Part-time,Commuter,Undergraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0700,Engineering,Full-time,Residential,Undergraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0701,Engineering,Full-time,Commuter,Undergraduate,1,8,1,1,1,1,0,1,1,1,1,0,10.4,1
+SYN-0702,Engineering,Full-time,Commuter,Postgraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0703,Computing,Part-time,Commuter,Postgraduate,1,6,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0704,Business,Full-time,Residential,Postgraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0705,Engineering,Full-time,Residential,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0706,Business,Part-time,Commuter,Postgraduate,1,10,1,1,0,1,0,1,1,1,0,0,,1
+SYN-0707,Health,Full-time,Commuter,Postgraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0708,Business,Part-time,Commuter,Postgraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0709,Engineering,Full-time,Commuter,Postgraduate,1,4,0,1,0,0,1,1,0,0,0,0,,0
+SYN-0710,Computing,Full-time,Commuter,Undergraduate,1,5,1,1,0,1,0,1,1,1,0,0,,1
+SYN-0711,Business,Full-time,Commuter,Undergraduate,1,5,0,1,1,0,1,1,0,0,0,0,,0
+SYN-0712,Computing,Full-time,Residential,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,0
+SYN-0713,Engineering,Full-time,Residential,Undergraduate,1,5,1,1,0,1,0,1,1,1,0,0,,1
+SYN-0714,Business,Full-time,Residential,Postgraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0715,Business,Full-time,Commuter,Undergraduate,1,11,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0716,Business,Full-time,Commuter,Undergraduate,0,2,0,0,0,0,4,1,1,0,0,0,,1
+SYN-0717,Computing,Full-time,Commuter,Undergraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0718,Computing,Full-time,Commuter,Postgraduate,1,6,1,1,0,1,0,1,1,1,1,1,18.7,1
+SYN-0719,Business,Part-time,Commuter,Undergraduate,0,12,1,0,1,0,2,1,1,1,1,1,13.6,0
+SYN-0720,Business,Full-time,Residential,Undergraduate,1,3,1,1,1,1,0,1,1,1,0,0,,1
+SYN-0721,Health,Full-time,Commuter,Undergraduate,0,0,0,0,1,0,4,1,1,1,0,0,,1
+SYN-0722,Social Sciences,Full-time,Residential,Postgraduate,1,8,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0723,Business,Full-time,Residential,Undergraduate,1,12,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0724,Business,Full-time,Residential,Undergraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0725,Engineering,Full-time,Commuter,Postgraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0726,Health,Full-time,Commuter,Postgraduate,1,3,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0727,Computing,Full-time,Commuter,Undergraduate,1,17,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0728,Engineering,Full-time,Residential,Postgraduate,1,14,1,1,0,1,0,1,1,1,1,1,22.7,1
+SYN-0729,Engineering,Full-time,Commuter,Postgraduate,1,6,0,0,0,0,2,1,1,1,1,1,14.1,1
+SYN-0730,Business,Full-time,Commuter,Undergraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0731,Business,Part-time,Residential,Postgraduate,1,4,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0732,Health,Full-time,Commuter,Undergraduate,1,5,1,1,0,1,0,1,1,0,0,0,,1
+SYN-0733,Engineering,Full-time,Commuter,Postgraduate,0,1,0,0,1,1,4,1,1,1,1,1,13.0,0
+SYN-0734,Engineering,Full-time,Commuter,Undergraduate,1,6,1,1,0,0,0,0,0,0,0,0,,1
+SYN-0735,Engineering,Full-time,Commuter,Undergraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0736,Computing,Part-time,Residential,Undergraduate,0,2,0,0,0,0,4,1,1,1,0,0,,1
+SYN-0737,Business,Full-time,Residential,Undergraduate,1,7,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0738,Health,Full-time,Commuter,Undergraduate,1,16,1,1,1,1,0,1,1,1,1,0,10.0,1
+SYN-0739,Social Sciences,Full-time,Commuter,Undergraduate,1,3,1,1,0,0,0,0,0,0,0,0,,1
+SYN-0740,Health,Full-time,Residential,Undergraduate,0,4,1,1,0,0,1,1,0,0,0,0,,1
+SYN-0741,Computing,Full-time,Residential,Undergraduate,1,5,1,0,1,1,1,1,1,0,0,0,,1
+SYN-0742,Social Sciences,Full-time,Commuter,Postgraduate,1,9,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0743,Social Sciences,Full-time,Residential,Undergraduate,1,5,0,0,1,0,2,1,1,1,1,1,54.1,1
+SYN-0744,Social Sciences,Full-time,Commuter,Undergraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0745,Business,Full-time,Commuter,Postgraduate,1,9,0,1,1,0,1,1,0,0,0,0,,1
+SYN-0746,Computing,Full-time,Commuter,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0747,Computing,Full-time,Commuter,Postgraduate,1,10,1,1,0,1,0,1,1,0,0,0,,1
+SYN-0748,Business,Full-time,Commuter,Postgraduate,1,6,1,1,1,1,0,1,1,1,0,0,,1
+SYN-0749,Business,Full-time,Commuter,Undergraduate,1,7,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0750,Business,Full-time,Commuter,Postgraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0751,Social Sciences,Full-time,Residential,Undergraduate,1,5,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0752,Engineering,Full-time,Commuter,Undergraduate,1,5,0,1,0,0,1,1,0,0,0,0,,0
+SYN-0753,Business,Full-time,Commuter,Undergraduate,1,12,0,0,1,1,2,1,1,1,1,1,8.1,0
+SYN-0754,Business,Full-time,Commuter,Undergraduate,1,4,0,0,0,0,2,1,1,1,1,0,48.6,1
+SYN-0755,Health,Part-time,Residential,Undergraduate,1,16,1,1,0,1,0,1,1,1,1,1,27.3,1
+SYN-0756,Health,Full-time,Residential,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0757,Computing,Full-time,Commuter,Undergraduate,1,10,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0758,Social Sciences,Full-time,Commuter,Undergraduate,0,14,0,0,1,0,3,1,1,1,1,1,9.0,1
+SYN-0759,Computing,Full-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0760,Health,Full-time,Commuter,Postgraduate,1,9,1,1,0,1,0,1,1,1,1,1,29.2,1
+SYN-0761,Health,Full-time,Commuter,Undergraduate,1,6,0,0,0,0,2,1,1,1,0,0,,1
+SYN-0762,Health,Full-time,Commuter,Postgraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0763,Health,Full-time,Residential,Undergraduate,1,8,1,1,0,1,0,1,1,1,0,0,,1
+SYN-0764,Computing,Full-time,Residential,Undergraduate,1,9,1,1,0,1,0,1,1,1,0,0,,1
+SYN-0765,Health,Full-time,Commuter,Undergraduate,1,8,0,1,1,0,1,1,0,0,0,0,,1
+SYN-0766,Business,Full-time,Residential,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0767,Health,Full-time,Commuter,Undergraduate,1,6,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0768,Computing,Full-time,Commuter,Undergraduate,1,3,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0769,Health,Full-time,Residential,Undergraduate,1,8,1,1,0,1,0,1,1,1,1,1,14.9,1
+SYN-0770,Business,Part-time,Commuter,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0771,Business,Full-time,Commuter,Postgraduate,1,11,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0772,Social Sciences,Full-time,Commuter,Postgraduate,1,7,1,0,0,0,1,1,0,0,0,0,,1
+SYN-0773,Social Sciences,Full-time,Commuter,Undergraduate,1,6,1,1,1,1,0,1,1,1,0,0,,1
+SYN-0774,Engineering,Full-time,Commuter,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0775,Business,Full-time,Commuter,Foundation,1,8,1,1,0,1,0,1,1,1,1,0,12.7,1
+SYN-0776,Social Sciences,Full-time,Commuter,Undergraduate,1,4,1,0,0,0,1,1,0,0,0,0,,1
+SYN-0777,Business,Part-time,Commuter,Undergraduate,1,16,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0778,Engineering,Full-time,Commuter,Undergraduate,0,3,1,1,0,0,1,1,0,0,0,0,,0
+SYN-0779,Computing,Part-time,Residential,Undergraduate,1,3,0,0,1,1,2,0,1,0,0,0,,1
+SYN-0780,Business,Full-time,Commuter,Postgraduate,1,15,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0781,Business,Full-time,Commuter,Postgraduate,1,4,0,1,0,0,1,1,0,0,0,0,,0
+SYN-0782,Social Sciences,Part-time,Commuter,Postgraduate,0,2,1,1,0,0,2,1,1,1,0,0,,1
+SYN-0783,Business,Part-time,Residential,Undergraduate,1,13,1,1,1,0,0,0,0,0,0,0,,1
+SYN-0784,Business,Full-time,Commuter,Postgraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0785,Health,Part-time,Commuter,Postgraduate,0,2,1,1,0,0,2,0,1,0,0,0,,1
+SYN-0786,Engineering,Full-time,Residential,Undergraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0787,Health,Full-time,Commuter,Undergraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0788,Computing,Full-time,Commuter,Postgraduate,1,5,1,1,0,1,0,1,1,1,1,1,20.8,1
+SYN-0789,Business,Full-time,Commuter,Undergraduate,1,4,1,1,1,1,0,1,1,1,1,1,16.4,1
+SYN-0790,Engineering,Full-time,Commuter,Postgraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0791,Social Sciences,Full-time,Commuter,Postgraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0792,Engineering,Full-time,Commuter,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0793,Business,Full-time,Residential,Undergraduate,0,3,1,1,0,0,1,0,0,0,0,0,,1
+SYN-0794,Business,Part-time,Commuter,Undergraduate,1,12,1,1,1,1,0,1,1,1,1,1,26.2,1
+SYN-0795,Computing,Full-time,Residential,Postgraduate,1,6,0,0,0,1,2,1,1,1,1,1,8.6,1
+SYN-0796,Business,Full-time,Commuter,Postgraduate,1,8,1,1,0,1,0,1,1,1,0,0,,1
+SYN-0797,Health,Full-time,Commuter,Postgraduate,1,4,1,1,0,0,0,1,0,0,0,0,,0
+SYN-0798,Computing,Part-time,Commuter,Foundation,1,8,1,1,0,0,0,1,0,0,0,0,,0
+SYN-0799,Business,Full-time,Residential,Undergraduate,1,8,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0800,Business,Full-time,Commuter,Undergraduate,1,6,1,1,0,1,0,1,1,0,0,0,,1
+SYN-0801,Business,Full-time,Commuter,Postgraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0802,Computing,Full-time,Commuter,Undergraduate,1,5,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0803,Computing,Full-time,Residential,Undergraduate,1,6,1,0,1,0,1,1,0,0,0,0,,1
+SYN-0804,Business,Full-time,Residential,Undergraduate,1,11,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0805,Engineering,Part-time,Commuter,Undergraduate,1,8,1,1,0,1,0,1,1,1,0,0,,1
+SYN-0806,Engineering,Full-time,Commuter,Undergraduate,1,7,1,1,0,1,0,1,1,1,0,0,,1
+SYN-0807,Engineering,Part-time,Residential,Undergraduate,1,9,1,1,1,1,0,1,1,1,0,0,,1
+SYN-0808,Social Sciences,Part-time,Residential,Postgraduate,1,6,1,0,0,0,1,1,0,0,0,0,,1
+SYN-0809,Business,Full-time,Commuter,Undergraduate,1,15,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0810,Social Sciences,Full-time,Commuter,Foundation,1,3,0,0,0,0,2,1,1,1,1,1,10.0,1
+SYN-0811,Business,Full-time,Commuter,Undergraduate,1,12,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0812,Computing,Full-time,Residential,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0813,Engineering,Full-time,Residential,Postgraduate,0,2,1,0,0,0,3,1,1,1,0,0,,0
+SYN-0814,Business,Full-time,Residential,Postgraduate,1,6,0,0,1,0,2,1,1,1,1,1,14.2,0
+SYN-0815,Business,Full-time,Commuter,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0816,Business,Full-time,Commuter,Undergraduate,1,5,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0817,Business,Part-time,Commuter,Postgraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0818,Health,Full-time,Commuter,Postgraduate,1,5,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0819,Computing,Full-time,Residential,Undergraduate,1,5,1,1,0,1,0,1,1,1,0,0,,1
+SYN-0820,Engineering,Full-time,Commuter,Postgraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0821,Engineering,Full-time,Commuter,Undergraduate,0,8,1,1,1,0,1,1,0,0,0,0,,1
+SYN-0822,Business,Full-time,Commuter,Undergraduate,0,3,0,1,0,0,2,1,1,0,0,0,,1
+SYN-0823,Health,Full-time,Residential,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0824,Social Sciences,Part-time,Residential,Undergraduate,1,10,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0825,Social Sciences,Full-time,Commuter,Undergraduate,0,7,1,0,0,0,2,1,1,1,0,0,,1
+SYN-0826,Computing,Full-time,Residential,Undergraduate,1,6,1,0,0,0,1,1,0,0,0,0,,1
+SYN-0827,Computing,Full-time,Residential,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0828,Health,Full-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0829,Computing,Full-time,Commuter,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0830,Engineering,Full-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,0
+SYN-0831,Computing,Full-time,Commuter,Undergraduate,1,8,1,1,0,1,0,1,1,0,0,0,,1
+SYN-0832,Engineering,Full-time,Commuter,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0833,Social Sciences,Full-time,Commuter,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0834,Health,Full-time,Commuter,Postgraduate,0,7,0,0,1,0,3,1,1,1,0,0,,1
+SYN-0835,Computing,Part-time,Commuter,Undergraduate,1,4,1,0,1,0,1,1,0,0,0,0,,0
+SYN-0836,Health,Full-time,Residential,Undergraduate,0,5,1,1,1,1,1,1,1,1,0,0,,1
+SYN-0837,Business,Full-time,Residential,Undergraduate,0,0,1,1,0,0,2,0,1,0,0,0,,1
+SYN-0838,Health,Full-time,Commuter,Undergraduate,1,8,0,1,1,0,1,0,0,0,0,0,,1
+SYN-0839,Health,Full-time,Commuter,Undergraduate,1,10,1,1,0,1,0,1,1,1,0,0,,1
+SYN-0840,Engineering,Full-time,Residential,Postgraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0841,Business,Full-time,Commuter,Foundation,1,9,0,1,0,0,1,1,0,0,0,0,,0
+SYN-0842,Health,Full-time,Residential,Undergraduate,1,8,1,1,0,1,0,1,1,1,1,1,6.4,1
+SYN-0843,Engineering,Full-time,Commuter,Postgraduate,1,5,0,1,1,1,1,1,1,1,1,1,6.8,1
+SYN-0844,Business,Full-time,Commuter,Postgraduate,0,8,1,1,0,0,1,1,0,0,0,0,,1
+SYN-0845,Computing,Full-time,Residential,Undergraduate,1,11,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0846,Engineering,Full-time,Commuter,Undergraduate,1,11,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0847,Computing,Part-time,Commuter,Postgraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0848,Computing,Full-time,Residential,Undergraduate,1,6,1,1,0,1,0,1,1,1,1,1,11.4,1
+SYN-0849,Health,Full-time,Commuter,Foundation,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0850,Health,Full-time,Residential,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0851,Business,Full-time,Commuter,Undergraduate,1,3,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0852,Social Sciences,Full-time,Residential,Undergraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0853,Business,Full-time,Commuter,Postgraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0854,Engineering,Full-time,Commuter,Undergraduate,0,3,1,1,1,1,1,1,1,1,1,1,32.3,1
+SYN-0855,Computing,Full-time,Commuter,Undergraduate,1,6,1,1,1,1,0,1,1,1,1,0,13.1,1
+SYN-0856,Health,Full-time,Commuter,Postgraduate,0,2,1,1,0,0,2,1,1,1,0,0,,1
+SYN-0857,Health,Full-time,Residential,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0858,Engineering,Part-time,Commuter,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0859,Engineering,Part-time,Residential,Undergraduate,1,5,1,0,1,0,1,1,0,0,0,0,,1
+SYN-0860,Computing,Full-time,Residential,Postgraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0861,Engineering,Full-time,Commuter,Undergraduate,1,18,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0862,Engineering,Full-time,Commuter,Postgraduate,1,8,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0863,Engineering,Full-time,Residential,Undergraduate,0,5,1,1,1,0,1,1,0,0,0,0,,1
+SYN-0864,Business,Full-time,Commuter,Undergraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0865,Computing,Full-time,Residential,Undergraduate,1,6,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0866,Social Sciences,Full-time,Commuter,Undergraduate,0,11,1,1,0,0,1,1,0,0,0,0,,0
+SYN-0867,Business,Full-time,Commuter,Undergraduate,0,14,1,1,0,1,1,1,1,1,1,1,6.7,1
+SYN-0868,Business,Full-time,Commuter,Undergraduate,1,4,1,0,0,1,1,1,1,1,1,1,29.2,1
+SYN-0869,Health,Full-time,Commuter,Postgraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0870,Engineering,Full-time,Residential,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0871,Computing,Full-time,Commuter,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0872,Health,Part-time,Residential,Undergraduate,1,7,1,0,1,0,1,1,0,0,0,0,,1
+SYN-0873,Health,Full-time,Commuter,Postgraduate,1,8,1,1,0,1,0,0,1,0,0,0,,1
+SYN-0874,Social Sciences,Full-time,Residential,Foundation,1,7,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0875,Health,Full-time,Commuter,Postgraduate,0,2,1,1,1,1,2,1,1,1,1,1,43.3,1
+SYN-0876,Health,Full-time,Commuter,Postgraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0877,Computing,Full-time,Commuter,Undergraduate,1,4,1,1,0,1,0,1,1,1,1,0,12.2,1
+SYN-0878,Business,Full-time,Commuter,Undergraduate,1,6,0,1,1,0,1,1,0,0,0,0,,1
+SYN-0879,Health,Full-time,Commuter,Postgraduate,0,3,1,1,0,0,1,1,0,0,0,0,,1
+SYN-0880,Health,Part-time,Residential,Foundation,1,9,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0881,Engineering,Full-time,Residential,Postgraduate,1,13,1,1,0,1,0,1,1,1,1,1,14.4,1
+SYN-0882,Computing,Full-time,Commuter,Postgraduate,1,9,0,0,0,0,2,1,1,0,0,0,,1
+SYN-0883,Social Sciences,Part-time,Commuter,Undergraduate,1,4,0,1,1,1,1,1,1,1,1,1,46.1,1
+SYN-0884,Engineering,Full-time,Commuter,Undergraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0885,Computing,Full-time,Residential,Undergraduate,0,10,1,0,0,0,2,1,1,1,1,1,15.2,1
+SYN-0886,Social Sciences,Full-time,Commuter,Undergraduate,0,10,0,1,1,0,2,1,1,1,1,1,15.8,1
+SYN-0887,Social Sciences,Part-time,Residential,Undergraduate,1,4,0,1,1,1,1,1,1,1,1,1,60.7,1
+SYN-0888,Business,Full-time,Residential,Postgraduate,1,13,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0889,Business,Full-time,Commuter,Postgraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0890,Health,Full-time,Residential,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0891,Computing,Full-time,Commuter,Postgraduate,0,5,0,1,0,0,2,1,1,1,0,0,,1
+SYN-0892,Business,Part-time,Residential,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0893,Social Sciences,Part-time,Commuter,Postgraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0894,Engineering,Full-time,Commuter,Undergraduate,1,12,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0895,Health,Full-time,Commuter,Undergraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0896,Social Sciences,Full-time,Commuter,Foundation,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0897,Health,Full-time,Commuter,Foundation,1,10,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0898,Computing,Full-time,Commuter,Undergraduate,1,11,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0899,Health,Full-time,Residential,Foundation,1,6,1,1,1,0,0,1,0,0,0,0,,1
+SYN-0900,Engineering,Full-time,Commuter,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0901,Computing,Part-time,Residential,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0902,Engineering,Full-time,Commuter,Undergraduate,1,15,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0903,Social Sciences,Full-time,Commuter,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0904,Computing,Full-time,Commuter,Undergraduate,0,6,1,0,1,1,2,1,1,1,1,1,8.8,1
+SYN-0905,Computing,Full-time,Commuter,Undergraduate,1,6,1,0,1,0,1,1,0,0,0,0,,1
+SYN-0906,Engineering,Full-time,Commuter,Postgraduate,1,18,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0907,Business,Part-time,Commuter,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0908,Engineering,Full-time,Commuter,Undergraduate,0,7,0,1,1,1,2,1,1,1,1,1,18.0,1
+SYN-0909,Health,Full-time,Commuter,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0910,Computing,Full-time,Commuter,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0911,Business,Full-time,Commuter,Postgraduate,0,12,1,1,0,0,1,1,0,0,0,0,,1
+SYN-0912,Health,Full-time,Commuter,Undergraduate,1,11,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0913,Computing,Full-time,Commuter,Undergraduate,1,5,0,0,1,1,2,1,1,1,0,0,,1
+SYN-0914,Social Sciences,Full-time,Residential,Undergraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0915,Computing,Full-time,Residential,Undergraduate,1,7,1,1,0,0,0,0,0,0,0,0,,1
+SYN-0916,Computing,Full-time,Commuter,Undergraduate,1,9,1,1,0,0,0,0,0,0,0,0,,1
+SYN-0917,Social Sciences,Full-time,Residential,Undergraduate,1,6,0,1,1,0,1,1,0,0,0,0,,1
+SYN-0918,Engineering,Full-time,Commuter,Undergraduate,0,1,0,1,0,0,3,1,1,1,1,1,21.0,1
+SYN-0919,Business,Full-time,Commuter,Undergraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0920,Business,Full-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0921,Computing,Full-time,Commuter,Postgraduate,1,17,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0922,Business,Part-time,Residential,Postgraduate,1,4,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0923,Business,Full-time,Residential,Undergraduate,1,3,0,1,1,0,1,1,0,0,0,0,,1
+SYN-0924,Engineering,Full-time,Commuter,Foundation,1,14,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0925,Engineering,Full-time,Residential,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0926,Engineering,Full-time,Commuter,Undergraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0927,Computing,Full-time,Residential,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,0
+SYN-0928,Engineering,Full-time,Residential,Postgraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0929,Business,Part-time,Commuter,Undergraduate,1,8,0,1,1,1,1,1,1,1,0,0,,0
+SYN-0930,Business,Full-time,Residential,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0931,Computing,Full-time,Residential,Undergraduate,1,9,1,1,1,1,0,1,1,1,1,1,19.8,1
+SYN-0932,Computing,Full-time,Commuter,Undergraduate,0,10,1,0,1,0,2,0,1,0,0,0,,1
+SYN-0933,Computing,Full-time,Commuter,Postgraduate,1,5,0,0,1,1,2,1,1,1,0,0,,1
+SYN-0934,Computing,Full-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0935,Computing,Full-time,Commuter,Undergraduate,1,9,0,0,1,1,2,1,1,1,1,0,17.7,1
+SYN-0936,Health,Full-time,Commuter,Undergraduate,0,3,1,0,0,0,2,1,1,1,1,1,5.5,1
+SYN-0937,Computing,Full-time,Commuter,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0938,Social Sciences,Full-time,Commuter,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0939,Health,Part-time,Residential,Undergraduate,0,4,1,0,1,0,2,1,1,1,1,1,32.0,1
+SYN-0940,Computing,Full-time,Commuter,Undergraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0941,Business,Full-time,Commuter,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0942,Social Sciences,Full-time,Commuter,Undergraduate,0,5,1,1,1,0,1,1,0,0,0,0,,1
+SYN-0943,Health,Full-time,Commuter,Postgraduate,1,5,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0944,Engineering,Full-time,Residential,Undergraduate,0,8,1,1,0,0,1,1,0,0,0,0,,1
+SYN-0945,Health,Full-time,Commuter,Undergraduate,1,3,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0946,Social Sciences,Full-time,Commuter,Postgraduate,1,7,0,0,1,0,2,1,1,1,1,1,23.1,1
+SYN-0947,Engineering,Full-time,Commuter,Undergraduate,1,4,0,0,1,0,2,1,1,1,0,0,,1
+SYN-0948,Health,Full-time,Residential,Undergraduate,1,8,1,1,0,1,0,1,1,1,0,0,,1
+SYN-0949,Engineering,Full-time,Commuter,Postgraduate,0,5,0,0,1,0,3,1,1,0,0,0,,0
+SYN-0950,Business,Full-time,Commuter,Postgraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0951,Health,Full-time,Commuter,Undergraduate,0,14,1,0,0,0,2,1,1,0,0,0,,1
+SYN-0952,Engineering,Full-time,Commuter,Undergraduate,1,4,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0953,Business,Full-time,Residential,Undergraduate,1,11,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0954,Business,Full-time,Commuter,Postgraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0955,Computing,Full-time,Commuter,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0956,Computing,Part-time,Residential,Foundation,1,9,0,1,1,0,1,1,0,0,0,0,,1
+SYN-0957,Computing,Full-time,Commuter,Undergraduate,1,9,1,1,0,0,0,1,0,0,0,0,,0
+SYN-0958,Business,Full-time,Residential,Foundation,1,5,1,0,0,0,1,1,0,0,0,0,,0
+SYN-0959,Engineering,Full-time,Residential,Postgraduate,1,10,1,1,0,1,0,1,1,1,1,1,36.7,1
+SYN-0960,Computing,Part-time,Commuter,Undergraduate,1,3,1,1,0,0,0,1,0,0,0,0,,0
+SYN-0961,Health,Full-time,Commuter,Postgraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0962,Social Sciences,Full-time,Commuter,Undergraduate,0,6,1,0,1,0,2,1,1,1,1,1,10.4,1
+SYN-0963,Business,Full-time,Residential,Undergraduate,1,6,1,1,1,0,0,0,0,0,0,0,,1
+SYN-0964,Business,Full-time,Commuter,Postgraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0965,Social Sciences,Full-time,Commuter,Undergraduate,1,11,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0966,Business,Full-time,Residential,Undergraduate,1,7,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0967,Computing,Full-time,Commuter,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0968,Computing,Full-time,Commuter,Undergraduate,1,8,1,1,0,0,0,0,0,0,0,0,,1
+SYN-0969,Social Sciences,Full-time,Residential,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0970,Health,Part-time,Commuter,Foundation,0,5,1,1,1,0,1,1,0,0,0,0,,1
+SYN-0971,Business,Full-time,Residential,Undergraduate,1,3,1,1,0,0,0,0,0,0,0,0,,1
+SYN-0972,Business,Full-time,Residential,Undergraduate,1,5,1,1,1,1,0,1,1,1,1,1,17.7,1
+SYN-0973,Business,Full-time,Commuter,Postgraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0974,Social Sciences,Part-time,Commuter,Undergraduate,0,1,0,0,1,0,4,1,1,0,0,0,,1
+SYN-0975,Business,Full-time,Commuter,Foundation,1,3,1,1,0,1,0,1,1,1,0,0,,1
+SYN-0976,Computing,Full-time,Commuter,Foundation,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0977,Social Sciences,Part-time,Commuter,Undergraduate,1,8,1,1,0,1,0,0,1,0,0,0,,1
+SYN-0978,Business,Full-time,Commuter,Foundation,1,5,0,1,0,0,1,1,0,0,0,0,,1
+SYN-0979,Computing,Full-time,Residential,Postgraduate,0,8,0,1,1,0,2,1,1,1,1,1,12.3,1
+SYN-0980,Health,Full-time,Residential,Foundation,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0981,Health,Full-time,Residential,Undergraduate,1,6,0,0,0,0,2,1,1,1,0,0,,1
+SYN-0982,Business,Full-time,Commuter,Foundation,1,5,1,0,0,0,1,1,0,0,0,0,,1
+SYN-0983,Engineering,Full-time,Residential,Undergraduate,0,6,0,0,0,0,3,1,1,1,0,0,,1
+SYN-0984,Business,Full-time,Commuter,Undergraduate,1,4,0,1,1,1,1,1,1,1,1,1,16.4,1
+SYN-0985,Social Sciences,Part-time,Commuter,Postgraduate,1,6,0,1,1,1,1,1,1,1,0,0,,1
+SYN-0986,Computing,Full-time,Commuter,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0987,Business,Full-time,Commuter,Postgraduate,1,10,1,0,1,1,1,0,1,0,0,0,,0
+SYN-0988,Business,Full-time,Commuter,Undergraduate,0,4,0,0,0,0,3,1,1,1,0,0,,1
+SYN-0989,Engineering,Full-time,Commuter,Postgraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0990,Engineering,Part-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0991,Business,Full-time,Residential,Undergraduate,1,6,0,1,0,0,1,0,0,0,0,0,,1
+SYN-0992,Social Sciences,Full-time,Residential,Postgraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0993,Computing,Full-time,Commuter,Undergraduate,0,10,1,1,0,0,1,1,0,0,0,0,,1
+SYN-0994,Engineering,Full-time,Commuter,Postgraduate,1,4,0,1,1,0,1,1,0,0,0,0,,1
+SYN-0995,Social Sciences,Part-time,Residential,Undergraduate,0,6,0,1,0,0,2,1,1,1,1,1,13.3,0
+SYN-0996,Business,Full-time,Residential,Postgraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0997,Computing,Full-time,Commuter,Undergraduate,1,17,1,1,0,0,0,1,0,0,0,0,,1
+SYN-0998,Health,Full-time,Commuter,Undergraduate,1,8,1,1,1,1,0,1,1,1,0,0,,1
+SYN-0999,Computing,Full-time,Commuter,Undergraduate,1,8,1,1,1,0,0,1,0,0,0,0,,1
+SYN-1000,Engineering,Full-time,Commuter,Undergraduate,1,4,0,1,1,1,1,0,1,0,0,0,,0
+SYN-1001,Health,Full-time,Residential,Foundation,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1002,Health,Full-time,Residential,Foundation,1,3,0,0,0,0,2,1,1,0,0,0,,1
+SYN-1003,Engineering,Full-time,Commuter,Postgraduate,1,3,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1004,Health,Full-time,Residential,Undergraduate,1,10,1,1,1,0,0,1,0,0,0,0,,1
+SYN-1005,Engineering,Part-time,Commuter,Undergraduate,0,13,1,1,0,0,1,1,0,0,0,0,,1
+SYN-1006,Engineering,Full-time,Commuter,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1007,Health,Full-time,Residential,Undergraduate,1,17,1,1,0,0,0,0,0,0,0,0,,0
+SYN-1008,Social Sciences,Full-time,Commuter,Undergraduate,0,7,1,1,0,0,1,1,0,0,0,0,,1
+SYN-1009,Computing,Part-time,Commuter,Undergraduate,1,6,0,1,1,0,1,1,0,0,0,0,,1
+SYN-1010,Health,Full-time,Residential,Undergraduate,1,9,0,1,0,0,1,1,0,0,0,0,,1
+SYN-1011,Health,Full-time,Commuter,Postgraduate,1,6,1,0,0,0,1,1,0,0,0,0,,1
+SYN-1012,Business,Part-time,Commuter,Undergraduate,0,4,1,1,0,1,1,1,1,1,1,1,9.8,1
+SYN-1013,Social Sciences,Full-time,Residential,Undergraduate,1,8,1,1,0,1,0,1,1,1,1,1,27.3,1
+SYN-1014,Health,Full-time,Commuter,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1015,Engineering,Full-time,Residential,Postgraduate,1,10,1,1,1,0,0,1,0,0,0,0,,1
+SYN-1016,Computing,Full-time,Commuter,Foundation,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1017,Engineering,Full-time,Residential,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1018,Engineering,Part-time,Commuter,Undergraduate,1,13,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1019,Social Sciences,Full-time,Residential,Undergraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1020,Social Sciences,Full-time,Residential,Undergraduate,1,3,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1021,Computing,Full-time,Residential,Undergraduate,1,5,0,0,0,0,2,0,1,0,0,0,,1
+SYN-1022,Engineering,Full-time,Commuter,Undergraduate,0,10,1,1,0,0,1,1,0,0,0,0,,1
+SYN-1023,Engineering,Full-time,Residential,Foundation,1,5,0,1,0,0,1,1,0,0,0,0,,1
+SYN-1024,Health,Part-time,Commuter,Undergraduate,1,11,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1025,Business,Full-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1026,Computing,Full-time,Commuter,Foundation,1,7,1,1,1,0,0,1,0,0,0,0,,1
+SYN-1027,Engineering,Part-time,Commuter,Foundation,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1028,Engineering,Full-time,Commuter,Undergraduate,0,4,1,1,0,1,1,1,1,1,0,0,,0
+SYN-1029,Social Sciences,Part-time,Commuter,Undergraduate,1,7,0,0,0,0,2,1,1,1,0,0,,1
+SYN-1030,Computing,Full-time,Residential,Postgraduate,0,5,1,1,1,1,1,1,1,1,0,0,,1
+SYN-1031,Business,Full-time,Residential,Undergraduate,1,9,1,1,0,1,0,1,1,1,0,0,,1
+SYN-1032,Computing,Full-time,Commuter,Undergraduate,1,6,1,1,0,0,0,0,0,0,0,0,,1
+SYN-1033,Computing,Part-time,Commuter,Foundation,0,5,1,0,0,1,2,1,1,0,0,0,,1
+SYN-1034,Social Sciences,Full-time,Residential,Undergraduate,0,5,1,1,0,0,1,0,0,0,0,0,,1
+SYN-1035,Engineering,Full-time,Residential,Undergraduate,1,8,1,0,0,0,1,1,0,0,0,0,,1
+SYN-1036,Business,Full-time,Commuter,Postgraduate,1,6,1,0,1,0,1,1,0,0,0,0,,1
+SYN-1037,Computing,Full-time,Commuter,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1038,Social Sciences,Full-time,Commuter,Undergraduate,1,3,0,1,1,0,1,1,0,0,0,0,,1
+SYN-1039,Social Sciences,Part-time,Residential,Undergraduate,0,2,1,0,1,1,3,1,1,1,1,1,16.4,1
+SYN-1040,Social Sciences,Full-time,Commuter,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1041,Engineering,Full-time,Residential,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1042,Business,Full-time,Commuter,Undergraduate,1,11,0,1,0,0,1,1,0,0,0,0,,1
+SYN-1043,Health,Part-time,Commuter,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,0
+SYN-1044,Business,Full-time,Residential,Undergraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1045,Social Sciences,Part-time,Residential,Undergraduate,1,11,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1046,Computing,Part-time,Commuter,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1047,Social Sciences,Full-time,Commuter,Undergraduate,1,5,1,1,1,0,0,1,0,0,0,0,,0
+SYN-1048,Social Sciences,Full-time,Residential,Undergraduate,1,11,0,1,0,0,1,1,0,0,0,0,,1
+SYN-1049,Computing,Full-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1050,Health,Full-time,Commuter,Undergraduate,0,3,1,1,0,0,1,1,0,0,0,0,,1
+SYN-1051,Business,Part-time,Commuter,Undergraduate,1,13,1,1,1,1,0,1,1,1,1,1,13.9,1
+SYN-1052,Business,Full-time,Commuter,Undergraduate,1,16,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1053,Engineering,Full-time,Commuter,Undergraduate,1,7,0,1,0,0,1,1,0,0,0,0,,0
+SYN-1054,Health,Part-time,Residential,Postgraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1055,Computing,Part-time,Commuter,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1056,Business,Part-time,Commuter,Postgraduate,1,6,1,0,0,1,1,1,1,1,1,1,8.3,1
+SYN-1057,Engineering,Full-time,Commuter,Postgraduate,0,3,1,1,1,0,1,1,0,0,0,0,,1
+SYN-1058,Health,Full-time,Commuter,Undergraduate,1,13,1,1,1,0,0,1,0,0,0,0,,1
+SYN-1059,Health,Full-time,Residential,Postgraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1060,Business,Full-time,Commuter,Postgraduate,0,1,0,1,1,0,3,0,1,0,0,0,,1
+SYN-1061,Business,Full-time,Residential,Postgraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1062,Engineering,Full-time,Residential,Undergraduate,1,9,1,1,1,1,0,1,1,1,1,1,12.1,1
+SYN-1063,Business,Full-time,Commuter,Undergraduate,1,5,1,1,1,1,0,1,1,1,0,0,,1
+SYN-1064,Engineering,Part-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1065,Computing,Part-time,Commuter,Postgraduate,1,5,0,1,0,0,1,1,0,0,0,0,,1
+SYN-1066,Engineering,Full-time,Commuter,Postgraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1067,Health,Full-time,Residential,Undergraduate,0,3,0,0,1,0,3,1,1,1,1,0,9.3,0
+SYN-1068,Computing,Full-time,Residential,Foundation,1,9,1,1,0,0,0,0,0,0,0,0,,1
+SYN-1069,Health,Full-time,Residential,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1070,Health,Full-time,Residential,Undergraduate,0,4,1,1,0,0,1,1,0,0,0,0,,1
+SYN-1071,Engineering,Full-time,Commuter,Undergraduate,0,4,1,0,0,0,2,1,1,1,1,1,9.8,1
+SYN-1072,Engineering,Full-time,Commuter,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1073,Health,Full-time,Commuter,Undergraduate,0,12,0,0,0,0,3,1,1,1,1,1,27.7,1
+SYN-1074,Business,Full-time,Commuter,Undergraduate,1,13,1,1,0,1,0,1,1,1,1,1,19.6,1
+SYN-1075,Computing,Full-time,Residential,Postgraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1076,Business,Full-time,Residential,Foundation,1,12,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1077,Business,Full-time,Commuter,Undergraduate,1,6,1,1,0,0,0,0,0,0,0,0,,1
+SYN-1078,Business,Full-time,Residential,Undergraduate,1,5,1,1,1,0,0,1,0,0,0,0,,1
+SYN-1079,Health,Part-time,Residential,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1080,Computing,Full-time,Commuter,Undergraduate,1,7,1,0,1,0,1,1,0,0,0,0,,0
+SYN-1081,Business,Full-time,Residential,Undergraduate,0,5,1,0,1,1,2,1,1,1,1,1,13.7,1
+SYN-1082,Social Sciences,Full-time,Commuter,Undergraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1083,Health,Full-time,Commuter,Foundation,1,7,1,1,0,1,0,1,1,1,1,1,22.2,1
+SYN-1084,Social Sciences,Full-time,Commuter,Postgraduate,1,18,0,0,0,0,2,1,1,0,0,0,,0
+SYN-1085,Health,Full-time,Commuter,Undergraduate,1,9,1,1,1,0,0,1,0,0,0,0,,1
+SYN-1086,Computing,Full-time,Residential,Postgraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1087,Engineering,Full-time,Commuter,Undergraduate,0,5,1,1,0,0,1,1,0,0,0,0,,1
+SYN-1088,Social Sciences,Part-time,Commuter,Undergraduate,1,11,1,1,0,1,0,1,1,1,0,0,,1
+SYN-1089,Business,Full-time,Residential,Postgraduate,1,5,1,1,1,0,0,1,0,0,0,0,,1
+SYN-1090,Business,Full-time,Commuter,Undergraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1091,Engineering,Full-time,Commuter,Undergraduate,1,7,1,1,1,0,0,0,0,0,0,0,,1
+SYN-1092,Business,Full-time,Commuter,Foundation,1,4,0,1,0,0,1,1,0,0,0,0,,1
+SYN-1093,Engineering,Part-time,Commuter,Undergraduate,0,9,0,1,1,0,2,1,1,0,0,0,,1
+SYN-1094,Health,Part-time,Residential,Foundation,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1095,Engineering,Full-time,Commuter,Undergraduate,0,8,1,0,1,0,2,1,1,1,1,1,10.0,0
+SYN-1096,Computing,Full-time,Commuter,Undergraduate,1,5,0,1,1,0,1,1,0,0,0,0,,1
+SYN-1097,Social Sciences,Full-time,Residential,Foundation,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1098,Business,Full-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1099,Computing,Full-time,Residential,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1100,Business,Full-time,Residential,Postgraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1101,Computing,Part-time,Commuter,Undergraduate,1,8,1,1,1,0,0,1,0,0,0,0,,1
+SYN-1102,Computing,Full-time,Commuter,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1103,Business,Full-time,Residential,Undergraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1104,Health,Full-time,Commuter,Undergraduate,1,9,1,1,0,1,0,1,1,1,1,1,27.8,1
+SYN-1105,Business,Full-time,Residential,Undergraduate,0,3,1,1,1,0,1,1,0,0,0,0,,1
+SYN-1106,Health,Part-time,Residential,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1107,Computing,Full-time,Commuter,Postgraduate,1,9,1,1,1,1,0,1,1,1,0,0,,1
+SYN-1108,Engineering,Full-time,Commuter,Undergraduate,1,14,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1109,Computing,Full-time,Residential,Postgraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1110,Business,Full-time,Residential,Undergraduate,1,3,1,1,0,1,0,0,1,0,0,0,,1
+SYN-1111,Business,Part-time,Commuter,Postgraduate,1,4,1,1,0,0,0,0,0,0,0,0,,0
+SYN-1112,Business,Full-time,Commuter,Undergraduate,0,8,0,0,1,1,3,1,1,1,1,1,14.4,1
+SYN-1113,Health,Full-time,Residential,Undergraduate,1,16,1,1,0,1,0,1,1,1,1,1,13.3,1
+SYN-1114,Computing,Full-time,Residential,Undergraduate,0,3,1,1,0,0,1,1,0,0,0,0,,1
+SYN-1115,Business,Full-time,Residential,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1116,Computing,Part-time,Commuter,Postgraduate,1,5,0,1,0,0,1,1,0,0,0,0,,0
+SYN-1117,Health,Full-time,Commuter,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1118,Computing,Full-time,Commuter,Undergraduate,0,6,0,0,0,0,3,1,1,1,1,1,8.3,0
+SYN-1119,Engineering,Full-time,Commuter,Undergraduate,1,5,0,1,0,0,1,1,0,0,0,0,,1
+SYN-1120,Computing,Full-time,Commuter,Undergraduate,1,15,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1121,Business,Full-time,Residential,Undergraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1122,Computing,Full-time,Commuter,Undergraduate,1,6,1,1,0,1,0,1,1,1,1,1,12.4,1
+SYN-1123,Health,Full-time,Commuter,Undergraduate,1,5,1,1,0,0,0,0,0,0,0,0,,1
+SYN-1124,Health,Full-time,Commuter,Postgraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1125,Business,Full-time,Residential,Undergraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1126,Engineering,Full-time,Commuter,Undergraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1127,Social Sciences,Full-time,Residential,Undergraduate,1,8,1,1,1,0,0,1,0,0,0,0,,1
+SYN-1128,Business,Full-time,Commuter,Undergraduate,1,6,1,1,0,0,0,0,0,0,0,0,,1
+SYN-1129,Health,Part-time,Commuter,Postgraduate,0,4,1,0,1,0,2,1,1,1,0,0,,1
+SYN-1130,Computing,Full-time,Commuter,Postgraduate,1,4,1,1,1,1,0,1,1,0,0,0,,1
+SYN-1131,Computing,Full-time,Residential,Postgraduate,0,3,0,0,0,0,3,1,1,1,1,1,6.5,1
+SYN-1132,Health,Full-time,Commuter,Undergraduate,1,6,1,1,1,1,0,1,1,1,1,1,18.7,1
+SYN-1133,Engineering,Part-time,Residential,Undergraduate,1,13,1,1,1,0,0,1,0,0,0,0,,1
+SYN-1134,Engineering,Full-time,Residential,Undergraduate,1,7,1,1,0,0,0,0,0,0,0,0,,1
+SYN-1135,Engineering,Full-time,Residential,Undergraduate,1,17,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1136,Health,Full-time,Residential,Foundation,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1137,Computing,Full-time,Residential,Postgraduate,1,11,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1138,Social Sciences,Full-time,Commuter,Postgraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1139,Social Sciences,Full-time,Commuter,Undergraduate,1,6,1,1,1,0,0,1,0,0,0,0,,1
+SYN-1140,Engineering,Part-time,Commuter,Undergraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1141,Health,Part-time,Commuter,Undergraduate,1,5,0,0,0,1,2,1,1,1,0,0,,1
+SYN-1142,Social Sciences,Full-time,Residential,Undergraduate,1,7,1,0,0,0,1,1,0,0,0,0,,1
+SYN-1143,Health,Full-time,Commuter,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1144,Computing,Full-time,Residential,Postgraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1145,Engineering,Part-time,Residential,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1146,Computing,Full-time,Commuter,Undergraduate,0,2,1,1,0,0,2,1,1,1,1,1,21.8,1
+SYN-1147,Business,Full-time,Commuter,Undergraduate,1,6,1,1,1,0,0,1,0,0,0,0,,1
+SYN-1148,Computing,Part-time,Commuter,Undergraduate,1,8,1,0,0,0,1,1,0,0,0,0,,1
+SYN-1149,Computing,Full-time,Residential,Postgraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1150,Health,Full-time,Commuter,Undergraduate,0,3,1,1,0,0,1,1,0,0,0,0,,1
+SYN-1151,Business,Part-time,Commuter,Undergraduate,1,8,1,1,0,0,0,0,0,0,0,0,,1
+SYN-1152,Computing,Full-time,Commuter,Foundation,1,13,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1153,Health,Full-time,Commuter,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1154,Business,Full-time,Commuter,Undergraduate,1,6,0,1,0,1,1,1,1,0,0,0,,1
+SYN-1155,Social Sciences,Part-time,Commuter,Foundation,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1156,Engineering,Full-time,Residential,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1157,Computing,Part-time,Residential,Undergraduate,1,4,0,1,0,1,1,1,1,1,1,1,10.8,0
+SYN-1158,Engineering,Part-time,Commuter,Undergraduate,0,5,1,0,0,1,2,1,1,1,1,1,11.9,1
+SYN-1159,Business,Full-time,Commuter,Postgraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1160,Engineering,Full-time,Commuter,Foundation,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1161,Engineering,Full-time,Residential,Undergraduate,1,12,1,1,1,0,0,1,0,0,0,0,,1
+SYN-1162,Business,Part-time,Commuter,Undergraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1163,Computing,Full-time,Commuter,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1164,Business,Full-time,Residential,Postgraduate,1,7,0,1,0,0,1,1,0,0,0,0,,1
+SYN-1165,Social Sciences,Full-time,Commuter,Undergraduate,0,9,1,1,1,0,1,1,0,0,0,0,,1
+SYN-1166,Engineering,Part-time,Commuter,Undergraduate,0,7,1,1,0,0,1,1,0,0,0,0,,1
+SYN-1167,Social Sciences,Full-time,Commuter,Undergraduate,1,5,0,1,0,0,1,1,0,0,0,0,,1
+SYN-1168,Computing,Full-time,Residential,Undergraduate,1,5,0,1,0,0,1,1,0,0,0,0,,1
+SYN-1169,Engineering,Full-time,Commuter,Undergraduate,1,12,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1170,Engineering,Full-time,Commuter,Postgraduate,1,7,1,1,0,0,0,0,0,0,0,0,,1
+SYN-1171,Business,Full-time,Commuter,Undergraduate,0,3,1,1,1,1,1,1,1,1,1,1,9.6,1
+SYN-1172,Social Sciences,Full-time,Commuter,Undergraduate,1,7,1,1,1,1,0,1,1,1,1,1,14.7,1
+SYN-1173,Health,Full-time,Residential,Postgraduate,1,6,1,1,1,0,0,1,0,0,0,0,,1
+SYN-1174,Computing,Full-time,Residential,Postgraduate,1,4,0,1,1,1,1,1,1,1,1,1,9.9,1
+SYN-1175,Health,Part-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1176,Business,Full-time,Commuter,Undergraduate,0,2,0,0,1,0,4,1,1,0,0,0,,0
+SYN-1177,Health,Part-time,Commuter,Undergraduate,1,5,0,1,0,0,1,1,0,0,0,0,,1
+SYN-1178,Computing,Part-time,Residential,Undergraduate,0,13,0,0,1,0,3,1,1,0,0,0,,1
+SYN-1179,Business,Full-time,Commuter,Undergraduate,1,3,0,0,0,0,2,1,1,1,1,0,3.6,1
+SYN-1180,Social Sciences,Full-time,Commuter,Undergraduate,0,6,1,1,1,0,1,1,0,0,0,0,,0
+SYN-1181,Business,Full-time,Residential,Postgraduate,1,6,1,1,0,1,0,1,1,1,1,1,16.7,1
+SYN-1182,Health,Part-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1183,Business,Part-time,Residential,Undergraduate,1,3,1,1,0,1,0,1,1,1,1,1,16.3,1
+SYN-1184,Social Sciences,Full-time,Commuter,Undergraduate,1,11,1,1,1,0,0,1,0,0,0,0,,1
+SYN-1185,Business,Full-time,Commuter,Postgraduate,0,4,1,1,0,0,1,1,0,0,0,0,,1
+SYN-1186,Computing,Full-time,Commuter,Foundation,0,3,0,1,0,1,2,1,1,1,1,1,4.3,1
+SYN-1187,Business,Full-time,Commuter,Undergraduate,0,2,0,0,0,0,4,1,1,0,0,0,,1
+SYN-1188,Health,Part-time,Commuter,Postgraduate,0,11,1,1,1,0,1,0,0,0,0,0,,1
+SYN-1189,Computing,Full-time,Residential,Undergraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1190,Social Sciences,Full-time,Commuter,Postgraduate,1,6,1,1,0,0,0,1,0,0,0,0,,0
+SYN-1191,Business,Full-time,Residential,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1192,Computing,Full-time,Residential,Postgraduate,1,3,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1193,Health,Full-time,Commuter,Foundation,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1194,Computing,Part-time,Residential,Undergraduate,1,5,0,1,1,1,1,1,1,1,1,1,20.2,1
+SYN-1195,Computing,Full-time,Residential,Postgraduate,1,11,0,1,0,0,1,1,0,0,0,0,,1
+SYN-1196,Engineering,Full-time,Commuter,Postgraduate,1,5,1,1,1,0,0,1,0,0,0,0,,1
+SYN-1197,Health,Full-time,Residential,Foundation,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1198,Computing,Full-time,Commuter,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1199,Computing,Full-time,Residential,Undergraduate,1,3,0,0,0,0,2,0,1,0,0,0,,0
+SYN-1200,Computing,Full-time,Commuter,Foundation,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1201,Social Sciences,Full-time,Commuter,Undergraduate,1,12,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1202,Computing,Full-time,Residential,Undergraduate,0,3,1,1,0,0,1,0,0,0,0,0,,1
+SYN-1203,Social Sciences,Part-time,Commuter,Undergraduate,1,11,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1204,Social Sciences,Part-time,Commuter,Undergraduate,1,4,1,0,0,0,1,0,0,0,0,0,,1
+SYN-1205,Health,Full-time,Commuter,Undergraduate,1,5,1,0,1,0,1,1,0,0,0,0,,1
+SYN-1206,Health,Full-time,Residential,Undergraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1207,Business,Full-time,Commuter,Undergraduate,1,5,0,1,0,0,1,1,0,0,0,0,,1
+SYN-1208,Computing,Full-time,Commuter,Undergraduate,1,11,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1209,Engineering,Full-time,Residential,Undergraduate,0,5,1,0,0,1,2,1,1,1,1,0,23.2,1
+SYN-1210,Business,Full-time,Residential,Undergraduate,0,2,1,0,1,0,3,1,1,1,0,0,,0
+SYN-1211,Health,Full-time,Commuter,Foundation,1,13,1,1,0,1,0,1,1,1,1,1,34.7,1
+SYN-1212,Business,Full-time,Commuter,Postgraduate,0,3,0,0,1,1,3,1,1,1,0,0,,1
+SYN-1213,Health,Full-time,Residential,Undergraduate,1,12,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1214,Business,Full-time,Residential,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1215,Computing,Full-time,Residential,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1216,Computing,Full-time,Commuter,Foundation,1,11,1,1,1,0,0,1,0,0,0,0,,1
+SYN-1217,Social Sciences,Part-time,Commuter,Undergraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1218,Business,Part-time,Residential,Undergraduate,0,4,0,1,1,0,2,1,1,1,0,0,,1
+SYN-1219,Computing,Full-time,Residential,Undergraduate,1,4,1,1,1,0,0,1,0,0,0,0,,1
+SYN-1220,Computing,Full-time,Commuter,Postgraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1221,Business,Full-time,Commuter,Undergraduate,1,7,0,1,0,0,1,0,0,0,0,0,,1
+SYN-1222,Engineering,Full-time,Commuter,Undergraduate,1,13,0,1,0,0,1,1,0,0,0,0,,1
+SYN-1223,Business,Full-time,Commuter,Undergraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1224,Health,Full-time,Residential,Undergraduate,0,9,1,0,0,0,2,1,1,1,0,0,,1
+SYN-1225,Engineering,Full-time,Commuter,Undergraduate,0,1,1,1,1,0,2,1,1,1,0,0,,1
+SYN-1226,Business,Full-time,Residential,Postgraduate,1,11,1,1,0,0,0,0,0,0,0,0,,1
+SYN-1227,Social Sciences,Full-time,Commuter,Undergraduate,1,6,0,1,0,0,1,1,0,0,0,0,,1
+SYN-1228,Health,Full-time,Commuter,Undergraduate,1,18,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1229,Health,Full-time,Commuter,Undergraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1230,Health,Full-time,Residential,Undergraduate,1,7,1,1,1,0,0,1,0,0,0,0,,1
+SYN-1231,Business,Part-time,Commuter,Undergraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1232,Engineering,Full-time,Residential,Postgraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1233,Computing,Part-time,Commuter,Undergraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1234,Business,Full-time,Commuter,Postgraduate,1,12,0,1,1,0,1,1,0,0,0,0,,1
+SYN-1235,Business,Part-time,Commuter,Undergraduate,0,5,1,0,0,0,2,1,1,1,0,0,,1
+SYN-1236,Computing,Full-time,Residential,Undergraduate,1,6,1,1,1,1,0,1,1,1,1,1,26.0,1
+SYN-1237,Health,Full-time,Residential,Undergraduate,1,7,1,1,0,0,0,0,0,0,0,0,,1
+SYN-1238,Computing,Full-time,Residential,Postgraduate,1,8,1,0,0,1,1,1,1,1,0,0,,1
+SYN-1239,Business,Part-time,Commuter,Undergraduate,1,7,1,1,1,0,0,1,0,0,0,0,,1
+SYN-1240,Engineering,Full-time,Commuter,Foundation,1,4,0,1,0,0,1,1,0,0,0,0,,1
+SYN-1241,Business,Full-time,Commuter,Postgraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1242,Business,Full-time,Commuter,Postgraduate,1,8,1,1,1,0,0,1,0,0,0,0,,1
+SYN-1243,Engineering,Full-time,Commuter,Undergraduate,1,7,0,1,1,0,1,1,0,0,0,0,,0
+SYN-1244,Business,Full-time,Commuter,Undergraduate,0,2,0,1,1,0,3,1,1,1,1,1,22.1,1
+SYN-1245,Computing,Part-time,Residential,Undergraduate,1,5,0,0,0,0,2,0,1,0,0,0,,1
+SYN-1246,Engineering,Full-time,Commuter,Undergraduate,1,4,0,1,0,0,1,0,0,0,0,0,,1
+SYN-1247,Business,Full-time,Commuter,Undergraduate,1,15,1,0,0,0,1,1,0,0,0,0,,1
+SYN-1248,Health,Full-time,Residential,Foundation,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1249,Health,Full-time,Residential,Postgraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1250,Social Sciences,Full-time,Commuter,Foundation,1,3,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1251,Health,Full-time,Commuter,Undergraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1252,Social Sciences,Full-time,Commuter,Postgraduate,1,6,1,0,1,1,1,1,1,1,1,1,17.9,1
+SYN-1253,Engineering,Full-time,Commuter,Undergraduate,1,5,0,0,1,0,2,1,1,1,0,0,,1
+SYN-1254,Engineering,Full-time,Commuter,Undergraduate,1,18,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1255,Health,Full-time,Commuter,Undergraduate,1,12,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1256,Computing,Full-time,Commuter,Postgraduate,0,8,1,0,0,0,2,1,1,1,0,0,,1
+SYN-1257,Health,Full-time,Commuter,Undergraduate,1,6,0,1,0,0,1,1,0,0,0,0,,1
+SYN-1258,Social Sciences,Full-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1259,Computing,Full-time,Commuter,Undergraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1260,Computing,Full-time,Commuter,Postgraduate,1,5,0,1,0,0,1,1,0,0,0,0,,1
+SYN-1261,Computing,Full-time,Commuter,Foundation,1,6,1,1,0,0,0,0,0,0,0,0,,1
+SYN-1262,Computing,Part-time,Commuter,Undergraduate,1,7,1,1,1,0,0,1,0,0,0,0,,1
+SYN-1263,Computing,Full-time,Commuter,Undergraduate,1,9,1,1,1,0,0,1,0,0,0,0,,1
+SYN-1264,Computing,Full-time,Residential,Undergraduate,1,14,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1265,Health,Full-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1266,Business,Full-time,Commuter,Undergraduate,1,16,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1267,Engineering,Full-time,Commuter,Undergraduate,1,5,1,1,0,0,0,0,0,0,0,0,,1
+SYN-1268,Engineering,Full-time,Commuter,Undergraduate,1,12,1,1,0,0,0,0,0,0,0,0,,1
+SYN-1269,Health,Full-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1270,Engineering,Full-time,Commuter,Postgraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1271,Health,Part-time,Commuter,Undergraduate,0,1,1,0,1,1,3,1,1,1,1,1,19.1,1
+SYN-1272,Business,Full-time,Commuter,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1273,Social Sciences,Part-time,Commuter,Postgraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1274,Computing,Part-time,Commuter,Undergraduate,1,13,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1275,Business,Full-time,Commuter,Postgraduate,1,6,1,1,1,0,0,1,0,0,0,0,,1
+SYN-1276,Health,Full-time,Commuter,Undergraduate,1,6,0,0,0,0,2,1,1,1,0,0,,1
+SYN-1277,Health,Part-time,Commuter,Foundation,1,7,1,0,0,0,1,1,0,0,0,0,,0
+SYN-1278,Social Sciences,Full-time,Commuter,Undergraduate,1,7,1,1,0,1,0,1,1,1,1,1,21.1,1
+SYN-1279,Business,Full-time,Commuter,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1280,Computing,Full-time,Residential,Postgraduate,1,6,1,0,0,0,1,1,0,0,0,0,,1
+SYN-1281,Computing,Part-time,Residential,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1282,Computing,Full-time,Residential,Postgraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1283,Business,Full-time,Residential,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1284,Business,Full-time,Residential,Postgraduate,1,3,1,1,0,1,0,1,1,0,0,0,,1
+SYN-1285,Health,Full-time,Commuter,Foundation,0,6,1,1,1,0,1,1,0,0,0,0,,1
+SYN-1286,Computing,Full-time,Residential,Undergraduate,0,4,0,0,1,1,3,1,1,1,1,1,14.3,1
+SYN-1287,Social Sciences,Full-time,Commuter,Foundation,1,15,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1288,Business,Full-time,Commuter,Undergraduate,1,5,1,1,0,1,0,1,1,1,1,1,13.9,1
+SYN-1289,Computing,Full-time,Residential,Foundation,1,12,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1290,Business,Part-time,Commuter,Postgraduate,1,7,0,0,1,1,2,1,1,1,1,0,8.5,1
+SYN-1291,Computing,Full-time,Commuter,Undergraduate,1,5,1,1,0,0,0,0,0,0,0,0,,1
+SYN-1292,Social Sciences,Full-time,Commuter,Undergraduate,0,3,1,1,0,0,1,1,0,0,0,0,,1
+SYN-1293,Computing,Part-time,Commuter,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,0
+SYN-1294,Engineering,Full-time,Commuter,Postgraduate,1,6,1,0,0,0,1,1,0,0,0,0,,1
+SYN-1295,Engineering,Full-time,Commuter,Undergraduate,0,2,1,1,0,0,2,1,1,1,1,1,6.6,0
+SYN-1296,Business,Full-time,Commuter,Undergraduate,0,8,1,0,1,0,2,1,1,0,0,0,,0
+SYN-1297,Health,Full-time,Residential,Postgraduate,1,11,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1298,Engineering,Part-time,Commuter,Undergraduate,1,13,1,1,0,1,0,1,1,0,0,0,,1
+SYN-1299,Business,Full-time,Commuter,Postgraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1300,Health,Full-time,Commuter,Undergraduate,1,15,1,1,0,1,0,1,1,1,0,0,,1
+SYN-1301,Computing,Full-time,Commuter,Undergraduate,1,7,0,1,1,0,1,1,0,0,0,0,,0
+SYN-1302,Social Sciences,Full-time,Commuter,Undergraduate,1,4,1,0,0,1,1,1,1,0,0,0,,0
+SYN-1303,Engineering,Part-time,Commuter,Undergraduate,1,5,1,1,1,0,0,1,0,0,0,0,,1
+SYN-1304,Social Sciences,Full-time,Residential,Undergraduate,1,5,0,0,0,0,2,1,1,1,0,0,,1
+SYN-1305,Computing,Full-time,Commuter,Undergraduate,1,4,1,1,1,1,0,1,1,1,1,1,14.1,1
+SYN-1306,Computing,Full-time,Commuter,Undergraduate,0,4,0,0,0,0,3,1,1,0,0,0,,1
+SYN-1307,Computing,Full-time,Commuter,Undergraduate,0,5,0,1,0,0,2,1,1,1,1,1,12.8,1
+SYN-1308,Business,Full-time,Commuter,Undergraduate,1,9,1,0,1,0,1,1,0,0,0,0,,0
+SYN-1309,Computing,Part-time,Residential,Undergraduate,0,3,0,1,0,1,2,0,1,0,0,0,,0
+SYN-1310,Social Sciences,Part-time,Commuter,Foundation,1,4,0,1,0,0,1,1,0,0,0,0,,0
+SYN-1311,Business,Full-time,Commuter,Undergraduate,0,3,0,0,1,1,3,1,1,0,0,0,,1
+SYN-1312,Social Sciences,Full-time,Commuter,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1313,Engineering,Full-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1314,Health,Part-time,Commuter,Undergraduate,1,6,1,1,0,1,0,1,1,1,1,1,9.5,1
+SYN-1315,Engineering,Full-time,Commuter,Postgraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1316,Health,Full-time,Commuter,Undergraduate,1,15,1,1,0,0,0,0,0,0,0,0,,1
+SYN-1317,Social Sciences,Full-time,Residential,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1318,Health,Full-time,Residential,Undergraduate,1,5,0,1,0,0,1,1,0,0,0,0,,1
+SYN-1319,Business,Full-time,Residential,Postgraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1320,Computing,Full-time,Residential,Postgraduate,1,9,0,1,1,0,1,1,0,0,0,0,,1
+SYN-1321,Health,Full-time,Commuter,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1322,Computing,Full-time,Residential,Undergraduate,0,4,1,0,0,0,2,1,1,1,0,0,,1
+SYN-1323,Social Sciences,Full-time,Commuter,Postgraduate,0,13,1,1,1,0,1,1,0,0,0,0,,1
+SYN-1324,Health,Full-time,Commuter,Postgraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1325,Business,Full-time,Commuter,Undergraduate,0,1,0,1,1,0,3,1,1,1,0,0,,1
+SYN-1326,Social Sciences,Full-time,Commuter,Undergraduate,0,1,0,0,0,0,4,1,1,1,0,0,,0
+SYN-1327,Computing,Full-time,Commuter,Undergraduate,1,11,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1328,Business,Full-time,Residential,Undergraduate,0,8,1,1,0,0,1,1,0,0,0,0,,1
+SYN-1329,Engineering,Full-time,Commuter,Postgraduate,1,5,0,1,0,1,1,1,1,1,0,0,,0
+SYN-1330,Social Sciences,Full-time,Commuter,Undergraduate,1,3,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1331,Health,Full-time,Commuter,Undergraduate,1,16,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1332,Engineering,Full-time,Commuter,Postgraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1333,Health,Full-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1334,Business,Part-time,Commuter,Postgraduate,1,8,1,1,1,0,0,1,0,0,0,0,,1
+SYN-1335,Engineering,Part-time,Commuter,Postgraduate,1,9,1,1,1,1,0,1,1,1,0,0,,1
+SYN-1336,Computing,Full-time,Commuter,Postgraduate,0,3,0,0,0,0,3,1,1,1,0,0,,1
+SYN-1337,Health,Full-time,Commuter,Postgraduate,1,5,1,1,0,0,0,0,0,0,0,0,,1
+SYN-1338,Social Sciences,Full-time,Commuter,Undergraduate,1,5,0,1,0,0,1,1,0,0,0,0,,1
+SYN-1339,Health,Full-time,Commuter,Postgraduate,1,11,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1340,Engineering,Full-time,Commuter,Undergraduate,0,1,1,1,0,0,2,1,1,0,0,0,,1
+SYN-1341,Computing,Full-time,Commuter,Undergraduate,1,10,1,1,0,0,0,1,0,0,0,0,,0
+SYN-1342,Computing,Full-time,Commuter,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1343,Health,Part-time,Residential,Postgraduate,0,4,0,1,1,1,2,1,1,1,1,0,18.3,1
+SYN-1344,Social Sciences,Part-time,Commuter,Undergraduate,0,4,0,1,1,0,2,1,1,1,1,1,83.5,1
+SYN-1345,Business,Full-time,Residential,Undergraduate,1,4,0,1,1,0,1,1,0,0,0,0,,1
+SYN-1346,Computing,Full-time,Commuter,Postgraduate,1,11,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1347,Business,Part-time,Commuter,Postgraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1348,Computing,Full-time,Commuter,Undergraduate,0,2,0,1,1,0,3,1,1,1,0,0,,1
+SYN-1349,Computing,Full-time,Residential,Undergraduate,1,7,0,1,0,0,1,1,0,0,0,0,,0
+SYN-1350,Social Sciences,Full-time,Commuter,Undergraduate,1,4,0,1,1,0,1,1,0,0,0,0,,1
+SYN-1351,Health,Full-time,Commuter,Foundation,0,8,1,1,0,0,1,1,0,0,0,0,,1
+SYN-1352,Computing,Part-time,Residential,Undergraduate,1,7,0,1,1,0,1,1,0,0,0,0,,1
+SYN-1353,Health,Full-time,Commuter,Foundation,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1354,Computing,Full-time,Residential,Postgraduate,1,10,1,1,0,0,0,0,0,0,0,0,,1
+SYN-1355,Engineering,Full-time,Residential,Postgraduate,1,9,1,1,1,1,0,1,1,1,0,0,,1
+SYN-1356,Computing,Full-time,Commuter,Undergraduate,1,7,1,1,1,0,0,1,0,0,0,0,,1
+SYN-1357,Health,Full-time,Commuter,Undergraduate,1,12,1,1,0,1,0,1,1,1,0,0,,1
+SYN-1358,Computing,Part-time,Residential,Postgraduate,1,8,1,1,1,0,0,1,0,0,0,0,,1
+SYN-1359,Computing,Full-time,Commuter,Undergraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1360,Computing,Part-time,Commuter,Undergraduate,1,7,1,1,1,1,0,1,1,1,1,1,40.7,1
+SYN-1361,Engineering,Full-time,Residential,Postgraduate,1,6,1,1,0,1,0,1,1,1,1,1,23.0,1
+SYN-1362,Business,Full-time,Commuter,Postgraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1363,Computing,Full-time,Residential,Undergraduate,0,2,1,0,0,0,3,1,1,0,0,0,,1
+SYN-1364,Computing,Part-time,Commuter,Undergraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1365,Computing,Full-time,Commuter,Undergraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1366,Business,Full-time,Commuter,Postgraduate,1,6,1,1,1,1,0,1,1,1,1,0,23.6,1
+SYN-1367,Engineering,Full-time,Residential,Postgraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1368,Health,Full-time,Commuter,Postgraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1369,Computing,Full-time,Residential,Undergraduate,1,11,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1370,Engineering,Part-time,Residential,Foundation,1,5,0,1,0,0,1,1,0,0,0,0,,1
+SYN-1371,Health,Full-time,Residential,Undergraduate,1,7,0,0,0,0,2,1,1,1,1,1,17.0,1
+SYN-1372,Social Sciences,Full-time,Commuter,Undergraduate,0,4,0,1,0,0,2,1,1,1,0,0,,0
+SYN-1373,Business,Part-time,Commuter,Undergraduate,1,12,1,1,1,0,0,1,0,0,0,0,,0
+SYN-1374,Social Sciences,Full-time,Commuter,Postgraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1375,Business,Full-time,Commuter,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1376,Health,Full-time,Residential,Undergraduate,0,6,1,1,0,1,1,1,1,1,0,0,,1
+SYN-1377,Social Sciences,Full-time,Commuter,Undergraduate,0,7,1,1,0,0,1,0,0,0,0,0,,1
+SYN-1378,Engineering,Full-time,Commuter,Undergraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1379,Computing,Full-time,Commuter,Postgraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1380,Business,Full-time,Commuter,Foundation,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1381,Business,Full-time,Commuter,Undergraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1382,Business,Full-time,Commuter,Postgraduate,0,3,1,0,1,1,2,1,1,1,1,1,31.2,1
+SYN-1383,Social Sciences,Full-time,Commuter,Undergraduate,1,7,1,1,0,0,0,0,0,0,0,0,,1
+SYN-1384,Business,Part-time,Commuter,Undergraduate,1,3,1,1,0,0,0,0,0,0,0,0,,1
+SYN-1385,Business,Part-time,Residential,Undergraduate,1,5,1,1,1,1,0,1,1,1,0,0,,1
+SYN-1386,Business,Full-time,Commuter,Postgraduate,1,7,1,1,0,1,0,1,1,1,1,1,53.0,1
+SYN-1387,Health,Full-time,Residential,Undergraduate,1,13,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1388,Social Sciences,Full-time,Residential,Undergraduate,1,15,1,1,1,1,0,1,1,1,1,1,7.7,1
+SYN-1389,Health,Full-time,Commuter,Undergraduate,1,9,0,1,0,0,1,1,0,0,0,0,,1
+SYN-1390,Engineering,Full-time,Commuter,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1391,Business,Full-time,Commuter,Undergraduate,0,2,0,0,1,1,4,1,1,1,1,1,26.8,0
+SYN-1392,Computing,Full-time,Commuter,Postgraduate,1,12,1,1,0,0,0,0,0,0,0,0,,1
+SYN-1393,Social Sciences,Full-time,Commuter,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1394,Computing,Part-time,Residential,Undergraduate,1,6,1,1,0,0,0,0,0,0,0,0,,0
+SYN-1395,Business,Full-time,Residential,Undergraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1396,Business,Part-time,Residential,Foundation,1,14,1,1,1,0,0,1,0,0,0,0,,0
+SYN-1397,Business,Full-time,Commuter,Undergraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1398,Health,Full-time,Commuter,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1399,Health,Full-time,Commuter,Postgraduate,1,8,0,1,0,1,1,1,1,1,1,1,20.2,1
+SYN-1400,Business,Full-time,Commuter,Undergraduate,1,8,0,1,0,0,1,1,0,0,0,0,,1
+SYN-1401,Business,Full-time,Commuter,Undergraduate,1,3,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1402,Business,Full-time,Commuter,Postgraduate,1,14,0,1,0,0,1,1,0,0,0,0,,0
+SYN-1403,Health,Part-time,Commuter,Foundation,1,7,1,1,1,0,0,1,0,0,0,0,,1
+SYN-1404,Health,Full-time,Residential,Undergraduate,1,4,1,1,1,0,0,0,0,0,0,0,,1
+SYN-1405,Engineering,Full-time,Residential,Postgraduate,1,11,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1406,Health,Part-time,Commuter,Undergraduate,0,4,1,1,0,0,1,1,0,0,0,0,,1
+SYN-1407,Social Sciences,Full-time,Commuter,Undergraduate,0,8,1,1,0,1,1,1,1,0,0,0,,1
+SYN-1408,Health,Full-time,Commuter,Undergraduate,1,16,1,1,1,0,0,1,0,0,0,0,,1
+SYN-1409,Engineering,Full-time,Commuter,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1410,Computing,Part-time,Commuter,Undergraduate,1,6,1,0,1,1,1,1,1,1,0,0,,1
+SYN-1411,Business,Part-time,Commuter,Undergraduate,0,7,1,0,0,0,2,1,1,1,1,1,21.2,0
+SYN-1412,Computing,Full-time,Residential,Postgraduate,1,8,1,1,1,0,0,1,0,0,0,0,,1
+SYN-1413,Computing,Part-time,Commuter,Undergraduate,1,3,0,1,0,0,1,1,0,0,0,0,,0
+SYN-1414,Business,Full-time,Commuter,Postgraduate,1,4,0,0,0,0,2,1,1,1,1,1,9.1,0
+SYN-1415,Computing,Full-time,Commuter,Postgraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1416,Computing,Full-time,Commuter,Undergraduate,0,8,0,0,0,0,3,1,1,1,1,0,10.2,1
+SYN-1417,Health,Full-time,Commuter,Undergraduate,1,9,1,1,0,1,0,1,1,1,1,1,24.9,1
+SYN-1418,Computing,Full-time,Residential,Undergraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1419,Engineering,Part-time,Commuter,Foundation,0,2,1,0,1,1,3,1,1,0,0,0,,1
+SYN-1420,Business,Full-time,Commuter,Undergraduate,1,7,1,1,0,1,0,1,1,1,1,1,13.0,1
+SYN-1421,Business,Part-time,Commuter,Undergraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1422,Business,Part-time,Residential,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1423,Engineering,Full-time,Commuter,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1424,Computing,Full-time,Commuter,Postgraduate,1,11,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1425,Computing,Full-time,Commuter,Undergraduate,1,7,0,1,0,0,1,1,0,0,0,0,,1
+SYN-1426,Business,Full-time,Commuter,Undergraduate,1,7,1,1,0,0,0,0,0,0,0,0,,1
+SYN-1427,Computing,Full-time,Residential,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1428,Health,Full-time,Commuter,Undergraduate,1,13,1,1,0,0,0,0,0,0,0,0,,1
+SYN-1429,Computing,Full-time,Commuter,Postgraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1430,Social Sciences,Full-time,Commuter,Undergraduate,1,18,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1431,Engineering,Full-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1432,Computing,Full-time,Commuter,Undergraduate,1,7,1,1,0,1,0,1,1,1,0,0,,1
+SYN-1433,Social Sciences,Full-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1434,Health,Full-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1435,Business,Full-time,Commuter,Undergraduate,1,6,1,1,1,0,0,1,0,0,0,0,,1
+SYN-1436,Business,Full-time,Commuter,Undergraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1437,Business,Full-time,Residential,Foundation,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1438,Health,Full-time,Commuter,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1439,Business,Part-time,Commuter,Undergraduate,1,8,0,1,1,0,1,1,0,0,0,0,,1
+SYN-1440,Engineering,Full-time,Commuter,Undergraduate,1,4,0,1,0,0,1,1,0,0,0,0,,1
+SYN-1441,Health,Full-time,Residential,Undergraduate,1,3,0,0,0,0,2,1,1,1,0,0,,0
+SYN-1442,Health,Full-time,Commuter,Undergraduate,1,5,0,1,0,0,1,1,0,0,0,0,,1
+SYN-1443,Computing,Part-time,Residential,Undergraduate,1,6,0,1,1,0,1,1,0,0,0,0,,1
+SYN-1444,Social Sciences,Full-time,Commuter,Postgraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1445,Business,Full-time,Residential,Postgraduate,1,10,1,1,0,0,0,0,0,0,0,0,,1
+SYN-1446,Computing,Full-time,Residential,Foundation,1,6,1,1,0,1,0,1,1,1,1,1,11.2,1
+SYN-1447,Engineering,Part-time,Commuter,Undergraduate,1,4,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1448,Engineering,Full-time,Residential,Undergraduate,1,4,0,0,0,0,2,1,1,1,1,0,7.9,1
+SYN-1449,Social Sciences,Full-time,Commuter,Postgraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1450,Computing,Full-time,Commuter,Foundation,0,3,0,0,0,0,3,1,1,1,0,0,,0
+SYN-1451,Social Sciences,Full-time,Residential,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1452,Business,Full-time,Commuter,Undergraduate,1,6,0,0,0,0,2,1,1,1,1,1,24.8,1
+SYN-1453,Computing,Part-time,Commuter,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1454,Business,Full-time,Commuter,Postgraduate,0,7,1,1,1,1,1,1,1,1,1,1,30.1,1
+SYN-1455,Social Sciences,Full-time,Residential,Undergraduate,1,6,1,1,1,1,0,1,1,1,1,1,21.9,0
+SYN-1456,Engineering,Full-time,Commuter,Undergraduate,0,2,1,1,1,1,2,1,1,1,0,0,,0
+SYN-1457,Engineering,Full-time,Residential,Undergraduate,1,8,1,1,1,0,0,1,0,0,0,0,,1
+SYN-1458,Computing,Full-time,Residential,Undergraduate,0,1,1,1,1,0,2,1,1,1,1,1,13.3,1
+SYN-1459,Engineering,Full-time,Residential,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1460,Engineering,Full-time,Commuter,Undergraduate,1,18,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1461,Computing,Full-time,Commuter,Undergraduate,1,3,1,1,0,1,0,1,1,0,0,0,,1
+SYN-1462,Health,Full-time,Commuter,Undergraduate,1,7,1,1,1,0,0,1,0,0,0,0,,1
+SYN-1463,Health,Full-time,Commuter,Undergraduate,1,6,1,1,1,0,0,1,0,0,0,0,,1
+SYN-1464,Business,Full-time,Commuter,Undergraduate,1,11,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1465,Computing,Full-time,Commuter,Undergraduate,0,2,1,1,1,0,2,1,1,1,0,0,,0
+SYN-1466,Health,Full-time,Residential,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,0
+SYN-1467,Business,Full-time,Commuter,Undergraduate,0,3,1,0,1,1,2,1,1,1,1,1,7.8,1
+SYN-1468,Engineering,Full-time,Residential,Postgraduate,0,6,0,0,0,0,3,1,1,0,0,0,,0
+SYN-1469,Social Sciences,Full-time,Residential,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1470,Business,Full-time,Commuter,Foundation,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1471,Health,Full-time,Commuter,Undergraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1472,Business,Full-time,Commuter,Foundation,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1473,Computing,Full-time,Residential,Undergraduate,0,3,1,1,0,0,1,1,0,0,0,0,,1
+SYN-1474,Health,Full-time,Commuter,Undergraduate,1,8,1,1,0,0,0,1,0,0,0,0,,0
+SYN-1475,Business,Full-time,Residential,Postgraduate,1,4,1,1,1,0,0,1,0,0,0,0,,1
+SYN-1476,Social Sciences,Full-time,Commuter,Postgraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1477,Social Sciences,Full-time,Commuter,Undergraduate,1,9,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1478,Social Sciences,Part-time,Commuter,Undergraduate,1,10,1,1,1,0,0,1,0,0,0,0,,1
+SYN-1479,Health,Full-time,Commuter,Postgraduate,1,5,1,1,1,0,0,0,0,0,0,0,,0
+SYN-1480,Computing,Full-time,Commuter,Foundation,1,7,1,1,0,0,0,0,0,0,0,0,,1
+SYN-1481,Computing,Full-time,Residential,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1482,Engineering,Full-time,Commuter,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1483,Social Sciences,Full-time,Residential,Undergraduate,1,8,1,1,0,1,0,1,1,1,0,0,,1
+SYN-1484,Computing,Full-time,Residential,Postgraduate,0,9,1,1,0,0,1,1,0,0,0,0,,1
+SYN-1485,Social Sciences,Part-time,Residential,Undergraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1486,Health,Full-time,Commuter,Undergraduate,0,4,1,0,0,0,2,1,1,1,0,0,,1
+SYN-1487,Social Sciences,Full-time,Commuter,Postgraduate,1,18,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1488,Computing,Full-time,Commuter,Foundation,1,10,1,1,0,0,0,1,0,0,0,0,,0
+SYN-1489,Social Sciences,Part-time,Residential,Undergraduate,1,8,1,1,0,1,0,1,1,1,0,0,,1
+SYN-1490,Social Sciences,Full-time,Commuter,Undergraduate,1,6,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1491,Social Sciences,Full-time,Commuter,Undergraduate,1,4,1,1,1,1,0,1,1,1,1,1,11.4,1
+SYN-1492,Health,Full-time,Commuter,Postgraduate,1,5,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1493,Engineering,Full-time,Commuter,Foundation,1,5,0,1,0,0,1,1,0,0,0,0,,0
+SYN-1494,Computing,Full-time,Commuter,Undergraduate,1,6,1,1,0,0,0,0,0,0,0,0,,1
+SYN-1495,Health,Part-time,Residential,Undergraduate,0,3,0,1,0,0,2,1,1,1,0,0,,1
+SYN-1496,Health,Full-time,Residential,Undergraduate,1,10,1,1,1,0,0,1,0,0,0,0,,1
+SYN-1497,Engineering,Full-time,Commuter,Undergraduate,1,8,1,1,0,1,0,1,1,1,1,1,8.3,1
+SYN-1498,Engineering,Full-time,Commuter,Undergraduate,1,7,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1499,Business,Full-time,Commuter,Undergraduate,1,10,1,1,0,0,0,1,0,0,0,0,,1
+SYN-1500,Health,Full-time,Commuter,Undergraduate,0,13,1,1,1,0,1,1,0,0,0,0,,1
